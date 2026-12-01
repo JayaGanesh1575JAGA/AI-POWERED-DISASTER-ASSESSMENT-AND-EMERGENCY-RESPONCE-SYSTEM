@@ -1,0 +1,50 @@
+{
+  "data_origin": "synthetic",
+  "resources": [
+    {
+      "id": "res_team_1",
+      "name": "NDRF Search & Rescue A",
+      "category": "team",
+      "units": 2,
+      "home_facility_id": "fac_depot",
+      "can_traverse_flooded": false,
+      "speed_kmh": 35
+    },
+    {
+      "id": "res_boat_1",
+      "name": "Inflatable Rescue Boats",
+      "category": "equipment",
+      "units": 3,
+      "home_facility_id": "fac_depot",
+      "can_traverse_flooded": true,
+      "speed_kmh": 22
+    },
+    {
+      "id": "res_heli_1",
+      "name": "SAR Helicopter Unit",
+      "category": "equipment",
+      "units": 1,
+      "home_facility_id": "fac_helipad",
+      "can_traverse_flooded": true,
+      "speed_kmh": 140
+    },
+    {
+      "id": "res_med_1",
+      "name": "Trauma Medical Kits",
+      "category": "supplies",
+      "units": 150,
+      "home_facility_id": "fac_hosp",
+      "can_traverse_flooded": false,
+      "speed_kmh": 40
+    },
+    {
+      "id": "res_food_1",
+      "name": "Emergency Ration & Water Packs",
+      "category": "supplies",
+      "units": 600,
+      "home_facility_id": "fac_shelter",
+      "can_traverse_flooded": false,
+      "speed_kmh": 35
+    }
+  ]
+}

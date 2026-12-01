@@ -1,0 +1,50 @@
+{
+  "data_origin": "synthetic",
+  "zones": [
+    {
+      "zone_id": "zone_1",
+      "node_id": "N_2_2",
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "estimated_population": 1250,
+      "vulnerable_ratio": 0.32,
+      "data_origin": "synthetic"
+    },
+    {
+      "zone_id": "zone_2",
+      "node_id": "N_2_3",
+      "lat": 13.0827,
+      "lon": 80.2725442,
+      "estimated_population": 2100,
+      "vulnerable_ratio": 0.45,
+      "data_origin": "synthetic"
+    },
+    {
+      "zone_id": "zone_3",
+      "node_id": "N_3_3",
+      "lat": 13.0808922,
+      "lon": 80.2725442,
+      "estimated_population": 1800,
+      "vulnerable_ratio": 0.38,
+      "data_origin": "synthetic"
+    },
+    {
+      "zone_id": "zone_4",
+      "node_id": "N_1_2",
+      "lat": 13.0845078,
+      "lon": 80.2707,
+      "estimated_population": 640,
+      "vulnerable_ratio": 0.2,
+      "data_origin": "synthetic"
+    },
+    {
+      "zone_id": "zone_5",
+      "node_id": "N_3_1",
+      "lat": 13.0808922,
+      "lon": 80.2688558,
+      "estimated_population": 920,
+      "vulnerable_ratio": 0.25,
+      "data_origin": "synthetic"
+    }
+  ]
+}

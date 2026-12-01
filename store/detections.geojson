@@ -1,0 +1,8155 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709399,
+          13.08264
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          651.0,
+          394.0,
+          727.0,
+          459.0
+        ],
+        "lat": 13.08264,
+        "lon": 80.2709399,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6374,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270872,
+          13.0827873
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          585.0,
+          251.0,
+          633.0,
+          272.0
+        ],
+        "lat": 13.0827873,
+        "lon": 80.270872,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5668,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710192,
+          13.0827513
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          741.0,
+          286.0,
+          798.0,
+          316.0
+        ],
+        "lat": 13.0827513,
+        "lon": 80.2710192,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5582,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710463,
+          13.0827635
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          767.0,
+          270.0,
+          829.0,
+          305.0
+        ],
+        "lat": 13.0827635,
+        "lon": 80.2710463,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4909,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710606,
+          13.0828057
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          793.0,
+          233.0,
+          828.0,
+          250.0
+        ],
+        "lat": 13.0828057,
+        "lon": 80.2710606,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4477,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2704806,
+          13.0828219
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          175.0,
+          216.0,
+          204.0,
+          232.0
+        ],
+        "lat": 13.0828219,
+        "lon": 80.2704806,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4208,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709827,
+          13.0826975
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          697.0,
+          331.0,
+          769.0,
+          391.0
+        ],
+        "lat": 13.0826975,
+        "lon": 80.2709827,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4187,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705404,
+          13.0828905
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          189.0,
+          108.0,
+          322.0,
+          194.0
+        ],
+        "lat": 13.0828905,
+        "lon": 80.2705404,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3909,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710798,
+          13.082834
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          810.0,
+          199.0,
+          848.0,
+          223.0
+        ],
+        "lat": 13.082834,
+        "lon": 80.2710798,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3789,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710477,
+          13.0826274
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          770.0,
+          427.0,
+          848.0,
+          455.0
+        ],
+        "lat": 13.0826274,
+        "lon": 80.2710477,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3789,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707385,
+          13.0827699
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          426.0,
+          261.0,
+          505.0,
+          300.0
+        ],
+        "lat": 13.0827699,
+        "lon": 80.2707385,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3701,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710742,
+          13.0828214
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          802.0,
+          216.0,
+          846.0,
+          233.0
+        ],
+        "lat": 13.0828214,
+        "lon": 80.2710742,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.313,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709146,
+          13.0828196
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          632.0,
+          213.0,
+          675.0,
+          240.0
+        ],
+        "lat": 13.0828196,
+        "lon": 80.2709146,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3115,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710529,
+          13.0827873
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          783.0,
+          250.0,
+          824.0,
+          273.0
+        ],
+        "lat": 13.0827873,
+        "lon": 80.2710529,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3068,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708771,
+          13.0828001
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          591.0,
+          236.0,
+          637.0,
+          259.0
+        ],
+        "lat": 13.0828001,
+        "lon": 80.2708771,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2678,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703953,
+          13.0826339
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          59.0,
+          404.0,
+          115.0,
+          463.0
+        ],
+        "lat": 13.0826339,
+        "lon": 80.2703953,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2612,
+        "frame_id": 0,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708488,
+          13.0827891
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          561.0,
+          249.0,
+          607.0,
+          270.0
+        ],
+        "lat": 13.0827891,
+        "lon": 80.2708488,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.663,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270989,
+          13.0827567
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          710.0,
+          281.0,
+          763.0,
+          309.0
+        ],
+        "lat": 13.0827567,
+        "lon": 80.270989,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6562,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707139,
+          13.0827699
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          396.0,
+          261.0,
+          482.0,
+          300.0
+        ],
+        "lat": 13.0827699,
+        "lon": 80.2707139,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5829,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709116,
+          13.0826452
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          620.0,
+          388.0,
+          695.0,
+          453.0
+        ],
+        "lat": 13.0826452,
+        "lon": 80.2709116,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5535,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710495,
+          13.0828377
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          773.0,
+          196.0,
+          820.0,
+          218.0
+        ],
+        "lat": 13.0828377,
+        "lon": 80.2710495,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.456,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710799,
+          13.0827468
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          823.0,
+          294.0,
+          848.0,
+          318.0
+        ],
+        "lat": 13.0827468,
+        "lon": 80.2710799,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4387,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710296,
+          13.0828098
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          761.0,
+          229.0,
+          793.0,
+          245.0
+        ],
+        "lat": 13.0828098,
+        "lon": 80.2710296,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4324,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710379,
+          13.0828247
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          766.0,
+          212.0,
+          804.0,
+          230.0
+        ],
+        "lat": 13.0828247,
+        "lon": 80.2710379,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.425,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710128,
+          13.082769
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          733.0,
+          266.0,
+          790.0,
+          297.0
+        ],
+        "lat": 13.082769,
+        "lon": 80.2710128,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4108,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703953,
+          13.0826339
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          59.0,
+          403.0,
+          115.0,
+          464.0
+        ],
+        "lat": 13.0826339,
+        "lon": 80.2703953,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3946,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710471,
+          13.0828288
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          772.0,
+          207.0,
+          817.0,
+          226.0
+        ],
+        "lat": 13.0828288,
+        "lon": 80.2710471,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3619,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270888,
+          13.0828209
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          604.0,
+          211.0,
+          646.0,
+          239.0
+        ],
+        "lat": 13.0828209,
+        "lon": 80.270888,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3286,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710209,
+          13.0827896
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          748.0,
+          248.0,
+          790.0,
+          270.0
+        ],
+        "lat": 13.0827896,
+        "lon": 80.2710209,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3167,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709509,
+          13.0827024
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          662.0,
+          327.0,
+          734.0,
+          384.0
+        ],
+        "lat": 13.0827024,
+        "lon": 80.2709509,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3052,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707709,
+          13.0826657
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          494.0,
+          380.0,
+          510.0,
+          414.0
+        ],
+        "lat": 13.0826657,
+        "lon": 80.2707709,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3022,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707838,
+          13.0826741
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          509.0,
+          375.0,
+          523.0,
+          400.0
+        ],
+        "lat": 13.0826741,
+        "lon": 80.2707838,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2507,
+        "frame_id": 2,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709609,
+          13.0827599
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          681.0,
+          278.0,
+          731.0,
+          305.0
+        ],
+        "lat": 13.0827599,
+        "lon": 80.2709609,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.632,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703948,
+          13.0826348
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          58.0,
+          403.0,
+          115.0,
+          462.0
+        ],
+        "lat": 13.0826348,
+        "lon": 80.2703948,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5385,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708233,
+          13.0827919
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          534.0,
+          246.0,
+          579.0,
+          267.0
+        ],
+        "lat": 13.0827919,
+        "lon": 80.2708233,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.523,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705056,
+          13.0826089
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          154.0,
+          448.0,
+          262.0,
+          477.0
+        ],
+        "lat": 13.0826089,
+        "lon": 80.2705056,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5084,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27089,
+          13.0826495
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          597.0,
+          384.0,
+          670.0,
+          447.0
+        ],
+        "lat": 13.0826495,
+        "lon": 80.27089,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4642,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710544,
+          13.0827024
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          778.0,
+          341.0,
+          844.0,
+          370.0
+        ],
+        "lat": 13.0827024,
+        "lon": 80.2710544,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4532,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709829,
+          13.0827726
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          700.0,
+          263.0,
+          758.0,
+          292.0
+        ],
+        "lat": 13.0827726,
+        "lon": 80.2709829,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4184,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710633,
+          13.0827763
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          798.0,
+          263.0,
+          833.0,
+          284.0
+        ],
+        "lat": 13.0827763,
+        "lon": 80.2710633,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3966,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708619,
+          13.0828223
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          575.0,
+          209.0,
+          619.0,
+          238.0
+        ],
+        "lat": 13.0828223,
+        "lon": 80.2708619,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3727,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710103,
+          13.0828233
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          733.0,
+          212.0,
+          778.0,
+          233.0
+        ],
+        "lat": 13.0828233,
+        "lon": 80.2710103,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3614,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270693,
+          13.0827708
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          373.0,
+          260.0,
+          460.0,
+          299.0
+        ],
+        "lat": 13.0827708,
+        "lon": 80.270693,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3605,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270996,
+          13.0828108
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          726.0,
+          227.0,
+          756.0,
+          245.0
+        ],
+        "lat": 13.0828108,
+        "lon": 80.270996,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3544,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708585,
+          13.0826106
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          566.0,
+          445.0,
+          634.0,
+          476.0
+        ],
+        "lat": 13.0826106,
+        "lon": 80.2708585,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3542,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709893,
+          13.0827988
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          715.0,
+          237.0,
+          754.0,
+          261.0
+        ],
+        "lat": 13.0827988,
+        "lon": 80.2709893,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3378,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709149,
+          13.0827526
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          640.0,
+          286.0,
+          673.0,
+          313.0
+        ],
+        "lat": 13.0827526,
+        "lon": 80.2709149,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3067,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709296,
+          13.0827073
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          643.0,
+          322.0,
+          706.0,
+          378.0
+        ],
+        "lat": 13.0827073,
+        "lon": 80.2709296,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.305,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270312,
+          13.0828513
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          0.0,
+          179.0,
+          23.0,
+          206.0
+        ],
+        "lat": 13.0828513,
+        "lon": 80.270312,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2936,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710159,
+          13.082841
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          738.0,
+          194.0,
+          783.0,
+          213.0
+        ],
+        "lat": 13.082841,
+        "lon": 80.2710159,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2842,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2704856,
+          13.0828876
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          126.0,
+          108.0,
+          269.0,
+          200.0
+        ],
+        "lat": 13.0828876,
+        "lon": 80.2704856,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.275,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707491,
+          13.0826675
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          470.0,
+          378.0,
+          486.0,
+          412.0
+        ],
+        "lat": 13.0826675,
+        "lon": 80.2707491,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2838,
+        "frame_id": 4,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2704871,
+          13.0826089
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          139.0,
+          448.0,
+          236.0,
+          477.0
+        ],
+        "lat": 13.0826089,
+        "lon": 80.2704871,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.7309,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709338,
+          13.0827635
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          653.0,
+          274.0,
+          700.0,
+          301.0
+        ],
+        "lat": 13.0827635,
+        "lon": 80.2709338,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6458,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703953,
+          13.0826339
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          59.0,
+          403.0,
+          115.0,
+          464.0
+        ],
+        "lat": 13.0826339,
+        "lon": 80.2703953,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5327,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709018,
+          13.0827108
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          613.0,
+          318.0,
+          675.0,
+          374.0
+        ],
+        "lat": 13.0827108,
+        "lon": 80.2709018,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4618,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709524,
+          13.0827754
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          665.0,
+          260.0,
+          727.0,
+          289.0
+        ],
+        "lat": 13.0827754,
+        "lon": 80.2709524,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4251,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707996,
+          13.0827923
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          509.0,
+          245.0,
+          553.0,
+          267.0
+        ],
+        "lat": 13.0827923,
+        "lon": 80.2707996,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.419,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708665,
+          13.082653
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          571.0,
+          379.0,
+          644.0,
+          444.0
+        ],
+        "lat": 13.082653,
+        "lon": 80.2708665,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4187,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708385,
+          13.0828242
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          551.0,
+          208.0,
+          593.0,
+          235.0
+        ],
+        "lat": 13.0828242,
+        "lon": 80.2708385,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4131,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710282,
+          13.0827786
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          760.0,
+          261.0,
+          795.0,
+          281.0
+        ],
+        "lat": 13.0827786,
+        "lon": 80.2710282,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.405,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709716,
+          13.0828172
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          699.0,
+          220.0,
+          730.0,
+          238.0
+        ],
+        "lat": 13.0828172,
+        "lon": 80.2709716,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3951,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710282,
+          13.0827095
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          757.0,
+          335.0,
+          807.0,
+          360.0
+        ],
+        "lat": 13.0827095,
+        "lon": 80.2710282,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.378,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709887,
+          13.082841
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          712.0,
+          194.0,
+          751.0,
+          213.0
+        ],
+        "lat": 13.082841,
+        "lon": 80.2709887,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3648,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709609,
+          13.0827983
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          686.0,
+          239.0,
+          722.0,
+          260.0
+        ],
+        "lat": 13.0827983,
+        "lon": 80.2709609,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3542,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710215,
+          13.0827202
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          742.0,
+          318.0,
+          806.0,
+          353.0
+        ],
+        "lat": 13.0827202,
+        "lon": 80.2710215,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3484,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709859,
+          13.0828316
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          708.0,
+          206.0,
+          750.0,
+          221.0
+        ],
+        "lat": 13.0828316,
+        "lon": 80.2709859,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3467,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708913,
+          13.082754
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          613.0,
+          283.0,
+          649.0,
+          313.0
+        ],
+        "lat": 13.082754,
+        "lon": 80.2708913,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3392,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710343,
+          13.082608
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          757.0,
+          449.0,
+          834.0,
+          478.0
+        ],
+        "lat": 13.082608,
+        "lon": 80.2710343,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3045,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709596,
+          13.0827909
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          680.0,
+          249.0,
+          726.0,
+          266.0
+        ],
+        "lat": 13.0827909,
+        "lon": 80.2709596,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2932,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710059,
+          13.0828546
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          722.0,
+          179.0,
+          776.0,
+          199.0
+        ],
+        "lat": 13.0828546,
+        "lon": 80.2710059,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2689,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709258,
+          13.0827368
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          633.0,
+          299.0,
+          705.0,
+          335.0
+        ],
+        "lat": 13.0827368,
+        "lon": 80.2709258,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2666,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703141,
+          13.0828011
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          0.0,
+          231.0,
+          20.0,
+          262.0
+        ],
+        "lat": 13.0828011,
+        "lon": 80.2703141,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2612,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709937,
+          13.0828196
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          699.0,
+          212.0,
+          777.0,
+          241.0
+        ],
+        "lat": 13.0828196,
+        "lon": 80.2709937,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2572,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710241,
+          13.0827558
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          753.0,
+          285.0,
+          796.0,
+          307.0
+        ],
+        "lat": 13.0827558,
+        "lon": 80.2710241,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2533,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703963,
+          13.0828149
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          83.0,
+          223.0,
+          115.0,
+          240.0
+        ],
+        "lat": 13.0828149,
+        "lon": 80.2703963,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2529,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707277,
+          13.082667
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          447.0,
+          377.0,
+          462.0,
+          414.0
+        ],
+        "lat": 13.082667,
+        "lon": 80.2707277,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3213,
+        "frame_id": 6,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2704633,
+          13.0826089
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          111.0,
+          447.0,
+          211.0,
+          478.0
+        ],
+        "lat": 13.0826089,
+        "lon": 80.2704633,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.7331,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708449,
+          13.0826578
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          549.0,
+          375.0,
+          618.0,
+          437.0
+        ],
+        "lat": 13.0826578,
+        "lon": 80.2708449,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6553,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709089,
+          13.0827667
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          626.0,
+          271.0,
+          673.0,
+          297.0
+        ],
+        "lat": 13.0827667,
+        "lon": 80.2709089,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5892,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709933,
+          13.0827599
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          720.0,
+          280.0,
+          762.0,
+          303.0
+        ],
+        "lat": 13.0827599,
+        "lon": 80.2709933,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4616,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707773,
+          13.0827937
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          485.0,
+          245.0,
+          529.0,
+          264.0
+        ],
+        "lat": 13.0827937,
+        "lon": 80.2707773,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4313,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709992,
+          13.0827827
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          730.0,
+          257.0,
+          762.0,
+          276.0
+        ],
+        "lat": 13.0827827,
+        "lon": 80.2709992,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4267,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708817,
+          13.0827135
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          590.0,
+          315.0,
+          654.0,
+          371.0
+        ],
+        "lat": 13.0827135,
+        "lon": 80.2708817,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4264,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709348,
+          13.0827983
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          656.0,
+          240.0,
+          696.0,
+          259.0
+        ],
+        "lat": 13.0827983,
+        "lon": 80.2709348,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4024,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707784,
+          13.0828052
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          487.0,
+          230.0,
+          529.0,
+          254.0
+        ],
+        "lat": 13.0828052,
+        "lon": 80.2707784,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.396,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709261,
+          13.0827795
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          639.0,
+          257.0,
+          696.0,
+          283.0
+        ],
+        "lat": 13.0827795,
+        "lon": 80.2709261,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3938,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708953,
+          13.0827477
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          618.0,
+          296.0,
+          653.0,
+          314.0
+        ],
+        "lat": 13.0827477,
+        "lon": 80.2708953,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3789,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709564,
+          13.0828321
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          675.0,
+          205.0,
+          720.0,
+          221.0
+        ],
+        "lat": 13.0828321,
+        "lon": 80.2709564,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3786,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703949,
+          13.0826335
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          58.0,
+          403.0,
+          115.0,
+          465.0
+        ],
+        "lat": 13.0826335,
+        "lon": 80.2703949,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3621,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708123,
+          13.0828242
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          525.0,
+          209.0,
+          563.0,
+          234.0
+        ],
+        "lat": 13.0828242,
+        "lon": 80.2708123,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3464,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709406,
+          13.0828135
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          666.0,
+          225.0,
+          697.0,
+          241.0
+        ],
+        "lat": 13.0828135,
+        "lon": 80.2709406,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3279,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703557,
+          13.0828131
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          30.0,
+          223.0,
+          81.0,
+          244.0
+        ],
+        "lat": 13.0828131,
+        "lon": 80.2703557,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3251,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709321,
+          13.0827886
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          651.0,
+          250.0,
+          696.0,
+          270.0
+        ],
+        "lat": 13.0827886,
+        "lon": 80.2709321,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3106,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706393,
+          13.0827708
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          309.0,
+          261.0,
+          408.0,
+          298.0
+        ],
+        "lat": 13.0827708,
+        "lon": 80.2706393,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.302,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709592,
+          13.0828414
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          680.0,
+          195.0,
+          720.0,
+          211.0
+        ],
+        "lat": 13.0828414,
+        "lon": 80.2709592,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2966,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709782,
+          13.0828574
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          699.0,
+          177.0,
+          740.0,
+          195.0
+        ],
+        "lat": 13.0828574,
+        "lon": 80.2709782,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2906,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709978,
+          13.0827745
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          729.0,
+          267.0,
+          761.0,
+          284.0
+        ],
+        "lat": 13.0827745,
+        "lon": 80.2709978,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.277,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708412,
+          13.0828546
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          552.0,
+          178.0,
+          596.0,
+          200.0
+        ],
+        "lat": 13.0828546,
+        "lon": 80.2708412,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2683,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709638,
+          13.0828214
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          670.0,
+          210.0,
+          742.0,
+          239.0
+        ],
+        "lat": 13.0828214,
+        "lon": 80.2709638,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2599,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709933,
+          13.0827247
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          715.0,
+          313.0,
+          771.0,
+          348.0
+        ],
+        "lat": 13.0827247,
+        "lon": 80.2709933,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2507,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707064,
+          13.0826666
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          424.0,
+          378.0,
+          438.0,
+          414.0
+        ],
+        "lat": 13.0826666,
+        "lon": 80.2707064,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3036,
+        "frame_id": 8,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708831,
+          13.0827694
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          598.0,
+          268.0,
+          645.0,
+          294.0
+        ],
+        "lat": 13.0827694,
+        "lon": 80.2708831,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6785,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2704417,
+          13.0826084
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          89.0,
+          448.0,
+          185.0,
+          478.0
+        ],
+        "lat": 13.0826084,
+        "lon": 80.2704417,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6279,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708213,
+          13.0826596
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          525.0,
+          373.0,
+          590.0,
+          435.0
+        ],
+        "lat": 13.0826596,
+        "lon": 80.2708213,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5898,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709701,
+          13.0827202
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          697.0,
+          324.0,
+          739.0,
+          347.0
+        ],
+        "lat": 13.0827202,
+        "lon": 80.2709701,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5025,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709132,
+          13.0828196
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          641.0,
+          219.0,
+          663.0,
+          234.0
+        ],
+        "lat": 13.0828196,
+        "lon": 80.2709132,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4965,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709026,
+          13.0827831
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          618.0,
+          253.0,
+          666.0,
+          279.0
+        ],
+        "lat": 13.0827831,
+        "lon": 80.2709026,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4745,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708538,
+          13.0827184
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          563.0,
+          310.0,
+          620.0,
+          365.0
+        ],
+        "lat": 13.0827184,
+        "lon": 80.2708538,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4564,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707521,
+          13.0827937
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          458.0,
+          245.0,
+          502.0,
+          264.0
+        ],
+        "lat": 13.0827937,
+        "lon": 80.2707521,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4501,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709654,
+          13.0827663
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          692.0,
+          273.0,
+          729.0,
+          296.0
+        ],
+        "lat": 13.0827663,
+        "lon": 80.2709654,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3871,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708772,
+          13.0827449
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          584.0,
+          291.0,
+          648.0,
+          325.0
+        ],
+        "lat": 13.0827449,
+        "lon": 80.2708772,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3692,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707894,
+          13.0828251
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          500.0,
+          209.0,
+          539.0,
+          232.0
+        ],
+        "lat": 13.0828251,
+        "lon": 80.2707894,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3564,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710867,
+          13.0828522
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          822.0,
+          177.0,
+          848.0,
+          206.0
+        ],
+        "lat": 13.0828522,
+        "lon": 80.2710867,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3404,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709203,
+          13.0828335
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          646.0,
+          204.0,
+          672.0,
+          219.0
+        ],
+        "lat": 13.0828335,
+        "lon": 80.2709203,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3282,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270756,
+          13.0828071
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          463.0,
+          229.0,
+          505.0,
+          251.0
+        ],
+        "lat": 13.0828071,
+        "lon": 80.270756,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3176,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709079,
+          13.0828135
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          631.0,
+          222.0,
+          662.0,
+          244.0
+        ],
+        "lat": 13.0828135,
+        "lon": 80.2709079,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2981,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709046,
+          13.0828006
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          625.0,
+          237.0,
+          662.0,
+          257.0
+        ],
+        "lat": 13.0828006,
+        "lon": 80.2709046,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2928,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709343,
+          13.0828428
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          650.0,
+          193.0,
+          697.0,
+          210.0
+        ],
+        "lat": 13.0828428,
+        "lon": 80.2709343,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2836,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709491,
+          13.0828574
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          669.0,
+          177.0,
+          708.0,
+          195.0
+        ],
+        "lat": 13.0828574,
+        "lon": 80.2709491,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2794,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.271088,
+          13.0828372
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          827.0,
+          192.0,
+          848.0,
+          223.0
+        ],
+        "lat": 13.0828372,
+        "lon": 80.271088,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2786,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709681,
+          13.0827831
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          696.0,
+          256.0,
+          729.0,
+          276.0
+        ],
+        "lat": 13.0827831,
+        "lon": 80.2709681,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2783,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703322,
+          13.0828094
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          13.0,
+          228.0,
+          47.0,
+          247.0
+        ],
+        "lat": 13.0828094,
+        "lon": 80.2703322,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2732,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707896,
+          13.0826123
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          480.0,
+          439.0,
+          567.0,
+          478.0
+        ],
+        "lat": 13.0826123,
+        "lon": 80.2707896,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2594,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709702,
+          13.082731
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          696.0,
+          307.0,
+          739.0,
+          340.0
+        ],
+        "lat": 13.082731,
+        "lon": 80.2709702,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2516,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270685,
+          13.082667
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          400.0,
+          377.0,
+          415.0,
+          414.0
+        ],
+        "lat": 13.082667,
+        "lon": 80.270685,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3938,
+        "frame_id": 10,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703498,
+          13.082611
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          0.0,
+          442.0,
+          70.0,
+          478.0
+        ],
+        "lat": 13.082611,
+        "lon": 80.2703498,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.7821,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707941,
+          13.0826613
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          490.0,
+          374.0,
+          565.0,
+          430.0
+        ],
+        "lat": 13.0826613,
+        "lon": 80.2707941,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6733,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708586,
+          13.0827713
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          573.0,
+          266.0,
+          617.0,
+          292.0
+        ],
+        "lat": 13.0827713,
+        "lon": 80.2708586,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5211,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2704194,
+          13.082605
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          66.0,
+          456.0,
+          158.0,
+          478.0
+        ],
+        "lat": 13.082605,
+        "lon": 80.2704194,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5171,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707665,
+          13.0828265
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          475.0,
+          207.0,
+          515.0,
+          231.0
+        ],
+        "lat": 13.0828265,
+        "lon": 80.2707665,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4733,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270768,
+          13.0826127
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          454.0,
+          438.0,
+          545.0,
+          478.0
+        ],
+        "lat": 13.0826127,
+        "lon": 80.270768,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4582,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707303,
+          13.0827946
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          435.0,
+          244.0,
+          478.0,
+          263.0
+        ],
+        "lat": 13.0827946,
+        "lon": 80.2707303,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.448,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708509,
+          13.0827459
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          556.0,
+          290.0,
+          619.0,
+          324.0
+        ],
+        "lat": 13.0827459,
+        "lon": 80.2708509,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4084,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708861,
+          13.0828191
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          611.0,
+          219.0,
+          635.0,
+          235.0
+        ],
+        "lat": 13.0828191,
+        "lon": 80.2708861,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3881,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708748,
+          13.0827854
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          586.0,
+          250.0,
+          638.0,
+          277.0
+        ],
+        "lat": 13.0827854,
+        "lon": 80.2708748,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.383,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709362,
+          13.0827653
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          660.0,
+          273.0,
+          698.0,
+          298.0
+        ],
+        "lat": 13.0827653,
+        "lon": 80.2709362,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3723,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708992,
+          13.0828326
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          616.0,
+          204.0,
+          657.0,
+          221.0
+        ],
+        "lat": 13.0828326,
+        "lon": 80.2708992,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3559,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709403,
+          13.0827864
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          667.0,
+          253.0,
+          698.0,
+          272.0
+        ],
+        "lat": 13.0827864,
+        "lon": 80.2709403,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3557,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709237,
+          13.0828583
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          644.0,
+          176.0,
+          679.0,
+          194.0
+        ],
+        "lat": 13.0828583,
+        "lon": 80.2709237,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.343,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707308,
+          13.0828071
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          436.0,
+          229.0,
+          478.0,
+          251.0
+        ],
+        "lat": 13.0828071,
+        "lon": 80.2707308,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3403,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709062,
+          13.0828428
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          620.0,
+          193.0,
+          667.0,
+          210.0
+        ],
+        "lat": 13.0828428,
+        "lon": 80.2709062,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3195,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708817,
+          13.0828001
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          599.0,
+          239.0,
+          639.0,
+          256.0
+        ],
+        "lat": 13.0828001,
+        "lon": 80.2708817,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3007,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270829,
+          13.0827184
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          537.0,
+          311.0,
+          592.0,
+          364.0
+        ],
+        "lat": 13.0827184,
+        "lon": 80.270829,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3005,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708826,
+          13.0828131
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          604.0,
+          222.0,
+          635.0,
+          245.0
+        ],
+        "lat": 13.0828131,
+        "lon": 80.2708826,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2883,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709319,
+          13.0828177
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          658.0,
+          219.0,
+          686.0,
+          238.0
+        ],
+        "lat": 13.0828177,
+        "lon": 80.2709319,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2691,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709412,
+          13.0827328
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          664.0,
+          305.0,
+          708.0,
+          338.0
+        ],
+        "lat": 13.0827328,
+        "lon": 80.2709412,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2659,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708998,
+          13.0828485
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          619.0,
+          186.0,
+          654.0,
+          205.0
+        ],
+        "lat": 13.0828485,
+        "lon": 80.2708998,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2584,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706824,
+          13.0827681
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          382.0,
+          269.0,
+          428.0,
+          296.0
+        ],
+        "lat": 13.0827681,
+        "lon": 80.2706824,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2579,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709174,
+          13.0828532
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          630.0,
+          178.0,
+          680.0,
+          203.0
+        ],
+        "lat": 13.0828532,
+        "lon": 80.2709174,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2564,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709234,
+          13.0828386
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          643.0,
+          197.0,
+          681.0,
+          215.0
+        ],
+        "lat": 13.0828386,
+        "lon": 80.2709234,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2506,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706645,
+          13.0826662
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          377.0,
+          378.0,
+          393.0,
+          415.0
+        ],
+        "lat": 13.0826662,
+        "lon": 80.2706645,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5158,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708993,
+          13.082744
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          636.0,
+          296.0,
+          644.0,
+          322.0
+        ],
+        "lat": 13.082744,
+        "lon": 80.2708993,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.276,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706781,
+          13.0826758
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          392.0,
+          373.0,
+          408.0,
+          398.0
+        ],
+        "lat": 13.0826758,
+        "lon": 80.2706781,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2713,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708872,
+          13.0827422
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          621.0,
+          295.0,
+          633.0,
+          327.0
+        ],
+        "lat": 13.0827422,
+        "lon": 80.2708872,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2604,
+        "frame_id": 12,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708336,
+          13.0827745
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          547.0,
+          263.0,
+          589.0,
+          288.0
+        ],
+        "lat": 13.0827745,
+        "lon": 80.2708336,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6009,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707455,
+          13.082614
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          430.0,
+          435.0,
+          519.0,
+          478.0
+        ],
+        "lat": 13.082614,
+        "lon": 80.2707455,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5979,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707736,
+          13.082664
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          469.0,
+          369.0,
+          541.0,
+          429.0
+        ],
+        "lat": 13.082664,
+        "lon": 80.2707736,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.582,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708075,
+          13.0827216
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          516.0,
+          308.0,
+          566.0,
+          360.0
+        ],
+        "lat": 13.0827216,
+        "lon": 80.2708075,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5594,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707065,
+          13.0827946
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          410.0,
+          244.0,
+          452.0,
+          263.0
+        ],
+        "lat": 13.0827946,
+        "lon": 80.2707065,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5589,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708287,
+          13.0827454
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          529.0,
+          290.0,
+          598.0,
+          325.0
+        ],
+        "lat": 13.0827454,
+        "lon": 80.2708287,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.436,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708516,
+          13.0827873
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          563.0,
+          249.0,
+          611.0,
+          274.0
+        ],
+        "lat": 13.0827873,
+        "lon": 80.2708516,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3975,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709165,
+          13.0827346
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          638.0,
+          305.0,
+          680.0,
+          334.0
+        ],
+        "lat": 13.0827346,
+        "lon": 80.2709165,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3935,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707098,
+          13.082808
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          414.0,
+          228.0,
+          455.0,
+          250.0
+        ],
+        "lat": 13.082808,
+        "lon": 80.2707098,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3548,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270861,
+          13.0828228
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          583.0,
+          216.0,
+          609.0,
+          230.0
+        ],
+        "lat": 13.0828228,
+        "lon": 80.270861,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3372,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709099,
+          13.0827676
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          633.0,
+          270.0,
+          668.0,
+          296.0
+        ],
+        "lat": 13.0827676,
+        "lon": 80.2709099,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3276,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708678,
+          13.082833
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          587.0,
+          201.0,
+          619.0,
+          223.0
+        ],
+        "lat": 13.082833,
+        "lon": 80.2708678,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.324,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710891,
+          13.0828734
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          824.0,
+          162.0,
+          848.0,
+          176.0
+        ],
+        "lat": 13.0828734,
+        "lon": 80.2710891,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3204,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2709034,
+          13.0828196
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          626.0,
+          218.0,
+          657.0,
+          235.0
+        ],
+        "lat": 13.0828196,
+        "lon": 80.2709034,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3022,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708788,
+          13.08284
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          592.0,
+          196.0,
+          637.0,
+          213.0
+        ],
+        "lat": 13.08284,
+        "lon": 80.2708788,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3013,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708726,
+          13.0828503
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          591.0,
+          186.0,
+          624.0,
+          201.0
+        ],
+        "lat": 13.0828503,
+        "lon": 80.2708726,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2868,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270896,
+          13.0828607
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          616.0,
+          175.0,
+          648.0,
+          190.0
+        ],
+        "lat": 13.0828607,
+        "lon": 80.270896,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2805,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706427,
+          13.0826622
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          353.0,
+          381.0,
+          369.0,
+          421.0
+        ],
+        "lat": 13.0826622,
+        "lon": 80.2706427,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3052,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706581,
+          13.0826745
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          371.0,
+          374.0,
+          385.0,
+          400.0
+        ],
+        "lat": 13.0826745,
+        "lon": 80.2706581,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2816,
+        "frame_id": 14,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707836,
+          13.0827225
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          490.0,
+          309.0,
+          540.0,
+          357.0
+        ],
+        "lat": 13.0827225,
+        "lon": 80.2707836,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6436,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707541,
+          13.0826657
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          452.0,
+          367.0,
+          515.0,
+          427.0
+        ],
+        "lat": 13.0826657,
+        "lon": 80.2707541,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5329,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707252,
+          13.082614
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          409.0,
+          435.0,
+          495.0,
+          478.0
+        ],
+        "lat": 13.082614,
+        "lon": 80.2707252,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4847,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708265,
+          13.08279
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          537.0,
+          245.0,
+          583.0,
+          272.0
+        ],
+        "lat": 13.08279,
+        "lon": 80.2708265,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4709,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706823,
+          13.0827946
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          384.0,
+          244.0,
+          426.0,
+          263.0
+        ],
+        "lat": 13.0827946,
+        "lon": 80.2706823,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4582,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27081,
+          13.0827754
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          521.0,
+          262.0,
+          564.0,
+          287.0
+        ],
+        "lat": 13.0827754,
+        "lon": 80.27081,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4405,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708915,
+          13.0827314
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          613.0,
+          312.0,
+          651.0,
+          334.0
+        ],
+        "lat": 13.0827314,
+        "lon": 80.2708915,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4381,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708048,
+          13.0827472
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          504.0,
+          287.0,
+          571.0,
+          324.0
+        ],
+        "lat": 13.0827472,
+        "lon": 80.2708048,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.422,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708791,
+          13.0828186
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          603.0,
+          217.0,
+          628.0,
+          238.0
+        ],
+        "lat": 13.0828186,
+        "lon": 80.2708791,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3613,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708312,
+          13.0828098
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          548.0,
+          226.0,
+          581.0,
+          248.0
+        ],
+        "lat": 13.0828098,
+        "lon": 80.2708312,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3451,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708444,
+          13.0828349
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          560.0,
+          201.0,
+          596.0,
+          219.0
+        ],
+        "lat": 13.0828349,
+        "lon": 80.2708444,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3264,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708343,
+          13.0828233
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          556.0,
+          216.0,
+          579.0,
+          229.0
+        ],
+        "lat": 13.0828233,
+        "lon": 80.2708343,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3234,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270886,
+          13.0827731
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          608.0,
+          266.0,
+          641.0,
+          288.0
+        ],
+        "lat": 13.0827731,
+        "lon": 80.270886,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2993,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706851,
+          13.0828057
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          387.0,
+          231.0,
+          429.0,
+          252.0
+        ],
+        "lat": 13.0828057,
+        "lon": 80.2706851,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.285,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708857,
+          13.0827649
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          606.0,
+          272.0,
+          643.0,
+          300.0
+        ],
+        "lat": 13.0827649,
+        "lon": 80.2708857,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2765,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708895,
+          13.0827951
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          615.0,
+          244.0,
+          640.0,
+          262.0
+        ],
+        "lat": 13.0827951,
+        "lon": 80.2708895,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2753,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708514,
+          13.0828485
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          566.0,
+          186.0,
+          604.0,
+          205.0
+        ],
+        "lat": 13.0828485,
+        "lon": 80.2708514,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2724,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706191,
+          13.0826596
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          328.0,
+          385.0,
+          342.0,
+          423.0
+        ],
+        "lat": 13.0826596,
+        "lon": 80.2706191,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2923,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708826,
+          13.0826997
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          616.0,
+          342.0,
+          631.0,
+          375.0
+        ],
+        "lat": 13.0826997,
+        "lon": 80.2708826,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2635,
+        "frame_id": 16,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707072,
+          13.0826144
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          388.0,
+          434.0,
+          476.0,
+          478.0
+        ],
+        "lat": 13.0826144,
+        "lon": 80.2707072,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6219,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707863,
+          13.0827758
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          495.0,
+          262.0,
+          539.0,
+          286.0
+        ],
+        "lat": 13.0827758,
+        "lon": 80.2707863,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5672,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270735,
+          13.0826666
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          429.0,
+          366.0,
+          496.0,
+          426.0
+        ],
+        "lat": 13.0826666,
+        "lon": 80.270735,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5375,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270763,
+          13.0827243
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          468.0,
+          305.0,
+          517.0,
+          357.0
+        ],
+        "lat": 13.0827243,
+        "lon": 80.270763,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4926,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706604,
+          13.0827946
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          361.0,
+          244.0,
+          402.0,
+          263.0
+        ],
+        "lat": 13.0827946,
+        "lon": 80.2706604,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4694,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708095,
+          13.0828223
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          530.0,
+          217.0,
+          552.0,
+          230.0
+        ],
+        "lat": 13.0828223,
+        "lon": 80.2708095,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3951,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708605,
+          13.0827731
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          581.0,
+          264.0,
+          613.0,
+          290.0
+        ],
+        "lat": 13.0827731,
+        "lon": 80.2708605,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3834,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708033,
+          13.0827896
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          512.0,
+          247.0,
+          558.0,
+          271.0
+        ],
+        "lat": 13.0827896,
+        "lon": 80.2708033,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3693,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708059,
+          13.0828084
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          522.0,
+          229.0,
+          553.0,
+          248.0
+        ],
+        "lat": 13.0828084,
+        "lon": 80.2708059,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.366,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708205,
+          13.0828321
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          534.0,
+          202.0,
+          571.0,
+          224.0
+        ],
+        "lat": 13.0828321,
+        "lon": 80.2708205,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3577,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270846,
+          13.0828597
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          565.0,
+          175.0,
+          593.0,
+          192.0
+        ],
+        "lat": 13.0828597,
+        "lon": 80.270846,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3542,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706617,
+          13.0828089
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          363.0,
+          226.0,
+          403.0,
+          250.0
+        ],
+        "lat": 13.0828089,
+        "lon": 80.2706617,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3506,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707772,
+          13.0827535
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          489.0,
+          286.0,
+          526.0,
+          311.0
+        ],
+        "lat": 13.0827535,
+        "lon": 80.2707772,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3377,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706967,
+          13.0828279
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          400.0,
+          204.0,
+          441.0,
+          231.0
+        ],
+        "lat": 13.0828279,
+        "lon": 80.2706967,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.321,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708671,
+          13.0827459
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          587.0,
+          295.0,
+          623.0,
+          319.0
+        ],
+        "lat": 13.0827459,
+        "lon": 80.2708671,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3097,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710826,
+          13.0827873
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          823.0,
+          247.0,
+          848.0,
+          276.0
+        ],
+        "lat": 13.0827873,
+        "lon": 80.2710826,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2995,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708524,
+          13.0828177
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          573.0,
+          215.0,
+          601.0,
+          242.0
+        ],
+        "lat": 13.0828177,
+        "lon": 80.2708524,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2898,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708625,
+          13.0827942
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          585.0,
+          244.0,
+          612.0,
+          264.0
+        ],
+        "lat": 13.0827942,
+        "lon": 80.2708625,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2764,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708281,
+          13.0828391
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          537.0,
+          197.0,
+          584.0,
+          214.0
+        ],
+        "lat": 13.0828391,
+        "lon": 80.2708281,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2682,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708517,
+          13.0828261
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          572.0,
+          211.0,
+          600.0,
+          228.0
+        ],
+        "lat": 13.0828261,
+        "lon": 80.2708517,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2653,
+        "frame_id": 18,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270843,
+          13.0827427
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          561.0,
+          298.0,
+          597.0,
+          323.0
+        ],
+        "lat": 13.0827427,
+        "lon": 80.270843,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6006,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707136,
+          13.0826675
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          408.0,
+          365.0,
+          470.0,
+          425.0
+        ],
+        "lat": 13.0826675,
+        "lon": 80.2707136,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5551,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708392,
+          13.0827946
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          561.0,
+          244.0,
+          586.0,
+          263.0
+        ],
+        "lat": 13.0827946,
+        "lon": 80.2708392,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5178,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707405,
+          13.082726
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          443.0,
+          304.0,
+          493.0,
+          354.0
+        ],
+        "lat": 13.082726,
+        "lon": 80.2707405,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5133,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706874,
+          13.082614
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          367.0,
+          435.0,
+          453.0,
+          478.0
+        ],
+        "lat": 13.082614,
+        "lon": 80.2706874,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4853,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706395,
+          13.0827946
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          338.0,
+          244.0,
+          380.0,
+          263.0
+        ],
+        "lat": 13.0827946,
+        "lon": 80.2706395,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4158,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707696,
+          13.0827786
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          473.0,
+          258.0,
+          525.0,
+          284.0
+        ],
+        "lat": 13.0827786,
+        "lon": 80.2707696,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4093,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708369,
+          13.0827758
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          554.0,
+          263.0,
+          589.0,
+          285.0
+        ],
+        "lat": 13.0827758,
+        "lon": 80.2708369,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3972,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706393,
+          13.0828066
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          338.0,
+          230.0,
+          380.0,
+          251.0
+        ],
+        "lat": 13.0828066,
+        "lon": 80.2706393,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3856,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708286,
+          13.0828205
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          549.0,
+          214.0,
+          574.0,
+          237.0
+        ],
+        "lat": 13.0828205,
+        "lon": 80.2708286,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3728,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707857,
+          13.0828251
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          504.0,
+          213.0,
+          527.0,
+          228.0
+        ],
+        "lat": 13.0828251,
+        "lon": 80.2707857,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3725,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707821,
+          13.0828089
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          497.0,
+          227.0,
+          527.0,
+          249.0
+        ],
+        "lat": 13.0828089,
+        "lon": 80.2707821,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3651,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707591,
+          13.0827508
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          454.0,
+          285.0,
+          522.0,
+          318.0
+        ],
+        "lat": 13.0827508,
+        "lon": 80.2707591,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3595,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707531,
+          13.0827535
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          463.0,
+          286.0,
+          500.0,
+          311.0
+        ],
+        "lat": 13.0827535,
+        "lon": 80.2707531,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3464,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706991,
+          13.0828377
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          406.0,
+          199.0,
+          440.0,
+          215.0
+        ],
+        "lat": 13.0828377,
+        "lon": 80.2706991,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3261,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706107,
+          13.0826192
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          292.0,
+          425.0,
+          358.0,
+          476.0
+        ],
+        "lat": 13.0826192,
+        "lon": 80.2706107,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3075,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708201,
+          13.0828616
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          538.0,
+          174.0,
+          565.0,
+          189.0
+        ],
+        "lat": 13.0828616,
+        "lon": 80.2708201,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3012,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707815,
+          13.0827965
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          494.0,
+          241.0,
+          529.0,
+          262.0
+        ],
+        "lat": 13.0827965,
+        "lon": 80.2707815,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2838,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27079,
+          13.0828326
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          506.0,
+          203.0,
+          534.0,
+          222.0
+        ],
+        "lat": 13.0828326,
+        "lon": 80.27079,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2802,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705898,
+          13.082764
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          278.0,
+          273.0,
+          332.0,
+          301.0
+        ],
+        "lat": 13.082764,
+        "lon": 80.2705898,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2789,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708366,
+          13.0827658
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          554.0,
+          275.0,
+          589.0,
+          295.0
+        ],
+        "lat": 13.0827658,
+        "lon": 80.2708366,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2601,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2704124,
+          13.0826356
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          87.0,
+          419.0,
+          125.0,
+          444.0
+        ],
+        "lat": 13.0826356,
+        "lon": 80.2704124,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2548,
+        "frame_id": 20,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707422,
+          13.0827781
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          449.0,
+          260.0,
+          490.0,
+          283.0
+        ],
+        "lat": 13.0827781,
+        "lon": 80.2707422,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5856,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706139,
+          13.0827928
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          310.0,
+          246.0,
+          353.0,
+          265.0
+        ],
+        "lat": 13.0827928,
+        "lon": 80.2706139,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.548,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707166,
+          13.082726
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          417.0,
+          304.0,
+          467.0,
+          354.0
+        ],
+        "lat": 13.082726,
+        "lon": 80.2707166,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5456,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706909,
+          13.0826684
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          384.0,
+          365.0,
+          444.0,
+          423.0
+        ],
+        "lat": 13.0826684,
+        "lon": 80.2706909,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5082,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706653,
+          13.0826144
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          346.0,
+          434.0,
+          425.0,
+          478.0
+        ],
+        "lat": 13.0826144,
+        "lon": 80.2706653,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5014,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708185,
+          13.0827427
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          532.0,
+          296.0,
+          573.0,
+          325.0
+        ],
+        "lat": 13.0827427,
+        "lon": 80.2708185,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4922,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708119,
+          13.0827786
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          529.0,
+          261.0,
+          560.0,
+          281.0
+        ],
+        "lat": 13.0827786,
+        "lon": 80.2708119,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4398,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270616,
+          13.0828089
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          313.0,
+          226.0,
+          355.0,
+          250.0
+        ],
+        "lat": 13.0828089,
+        "lon": 80.270616,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3657,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707346,
+          13.0827513
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          425.0,
+          283.0,
+          498.0,
+          319.0
+        ],
+        "lat": 13.0827513,
+        "lon": 80.2707346,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3637,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707618,
+          13.0828251
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          477.0,
+          213.0,
+          503.0,
+          228.0
+        ],
+        "lat": 13.0828251,
+        "lon": 80.2707618,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.352,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707961,
+          13.0828607
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          512.0,
+          174.0,
+          540.0,
+          191.0
+        ],
+        "lat": 13.0828607,
+        "lon": 80.2707961,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3454,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706494,
+          13.0828261
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          351.0,
+          207.0,
+          389.0,
+          232.0
+        ],
+        "lat": 13.0828261,
+        "lon": 80.2706494,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3371,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708034,
+          13.0828219
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          520.0,
+          211.0,
+          549.0,
+          237.0
+        ],
+        "lat": 13.0828219,
+        "lon": 80.2708034,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3245,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707602,
+          13.0828094
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          473.0,
+          228.0,
+          504.0,
+          247.0
+        ],
+        "lat": 13.0828094,
+        "lon": 80.2707602,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3105,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707573,
+          13.0827969
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          465.0,
+          240.0,
+          506.0,
+          262.0
+        ],
+        "lat": 13.0827969,
+        "lon": 80.2707573,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3009,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707964,
+          13.0828517
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          512.0,
+          184.0,
+          541.0,
+          200.0
+        ],
+        "lat": 13.0828517,
+        "lon": 80.2707964,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2997,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706808,
+          13.0828382
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          392.0,
+          198.0,
+          415.0,
+          215.0
+        ],
+        "lat": 13.0828382,
+        "lon": 80.2706808,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2927,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703849,
+          13.0826265
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          54.0,
+          426.0,
+          96.0,
+          458.0
+        ],
+        "lat": 13.0826265,
+        "lon": 80.2703849,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2861,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707695,
+          13.08284
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          487.0,
+          197.0,
+          509.0,
+          212.0
+        ],
+        "lat": 13.08284,
+        "lon": 80.2707695,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2836,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705653,
+          13.0827631
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          253.0,
+          275.0,
+          304.0,
+          301.0
+        ],
+        "lat": 13.0827631,
+        "lon": 80.2705653,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2778,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707738,
+          13.0828513
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          487.0,
+          185.0,
+          518.0,
+          200.0
+        ],
+        "lat": 13.0828513,
+        "lon": 80.2707738,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2567,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705558,
+          13.0826517
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          255.0,
+          389.0,
+          275.0,
+          437.0
+        ],
+        "lat": 13.0826517,
+        "lon": 80.2705558,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3933,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708142,
+          13.0827113
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          542.0,
+          330.0,
+          555.0,
+          361.0
+        ],
+        "lat": 13.0827113,
+        "lon": 80.2708142,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2976,
+        "frame_id": 22,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707209,
+          13.0827795
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          426.0,
+          258.0,
+          467.0,
+          282.0
+        ],
+        "lat": 13.0827795,
+        "lon": 80.2707209,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6504,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270592,
+          13.0827923
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          287.0,
+          246.0,
+          329.0,
+          266.0
+        ],
+        "lat": 13.0827923,
+        "lon": 80.270592,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5842,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270734,
+          13.0827965
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          439.0,
+          240.0,
+          482.0,
+          263.0
+        ],
+        "lat": 13.0827965,
+        "lon": 80.270734,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5653,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706991,
+          13.082726
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          399.0,
+          304.0,
+          447.0,
+          354.0
+        ],
+        "lat": 13.082726,
+        "lon": 80.2706991,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5619,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27067,
+          13.0826684
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          360.0,
+          365.0,
+          422.0,
+          423.0
+        ],
+        "lat": 13.0826684,
+        "lon": 80.27067,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5499,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706455,
+          13.082614
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          323.0,
+          435.0,
+          404.0,
+          478.0
+        ],
+        "lat": 13.082614,
+        "lon": 80.2706455,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.523,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707968,
+          13.0827404
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          508.0,
+          301.0,
+          550.0,
+          325.0
+        ],
+        "lat": 13.0827404,
+        "lon": 80.2707968,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4708,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710747,
+          13.0827046
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          818.0,
+          324.0,
+          848.0,
+          382.0
+        ],
+        "lat": 13.0827046,
+        "lon": 80.2710747,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4532,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707919,
+          13.082779
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          508.0,
+          260.0,
+          538.0,
+          281.0
+        ],
+        "lat": 13.082779,
+        "lon": 80.2707919,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.441,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706835,
+          13.0828611
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          397.0,
+          169.0,
+          416.0,
+          195.0
+        ],
+        "lat": 13.0828611,
+        "lon": 80.2706835,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3475,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270773,
+          13.0828621
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          488.0,
+          174.0,
+          515.0,
+          188.0
+        ],
+        "lat": 13.0828621,
+        "lon": 80.270773,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3367,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707398,
+          13.0828237
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          455.0,
+          214.0,
+          478.0,
+          230.0
+        ],
+        "lat": 13.0828237,
+        "lon": 80.2707398,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3083,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707532,
+          13.0828522
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          465.0,
+          183.0,
+          496.0,
+          200.0
+        ],
+        "lat": 13.0828522,
+        "lon": 80.2707532,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2891,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707051,
+          13.082754
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          409.0,
+          284.0,
+          450.0,
+          312.0
+        ],
+        "lat": 13.082754,
+        "lon": 80.2707051,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2832,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705927,
+          13.0828071
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          288.0,
+          228.0,
+          330.0,
+          252.0
+        ],
+        "lat": 13.0828071,
+        "lon": 80.2705927,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2681,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707474,
+          13.08284
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          462.0,
+          197.0,
+          487.0,
+          212.0
+        ],
+        "lat": 13.08284,
+        "lon": 80.2707474,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2663,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707583,
+          13.0826732
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          461.0,
+          372.0,
+          515.0,
+          405.0
+        ],
+        "lat": 13.0826732,
+        "lon": 80.2707583,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2655,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707483,
+          13.0828298
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          458.0,
+          206.0,
+          493.0,
+          225.0
+        ],
+        "lat": 13.0828298,
+        "lon": 80.2707483,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.261,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705328,
+          13.0826469
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          230.0,
+          394.0,
+          249.0,
+          443.0
+        ],
+        "lat": 13.0826469,
+        "lon": 80.2705328,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3141,
+        "frame_id": 24,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710691,
+          13.0827175
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          804.0,
+          321.0,
+          848.0,
+          356.0
+        ],
+        "lat": 13.0827175,
+        "lon": 80.2710691,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.7495,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706591,
+          13.0826679
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          346.0,
+          364.0,
+          412.0,
+          425.0
+        ],
+        "lat": 13.0826679,
+        "lon": 80.2706591,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6781,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706903,
+          13.0827269
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          386.0,
+          302.0,
+          441.0,
+          354.0
+        ],
+        "lat": 13.0827269,
+        "lon": 80.2706903,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5916,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706401,
+          13.082614
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          321.0,
+          436.0,
+          394.0,
+          477.0
+        ],
+        "lat": 13.082614,
+        "lon": 80.2706401,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5815,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705818,
+          13.0827923
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          276.0,
+          246.0,
+          318.0,
+          266.0
+        ],
+        "lat": 13.0827923,
+        "lon": 80.2705818,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5795,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707247,
+          13.0827965
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          429.0,
+          240.0,
+          472.0,
+          263.0
+        ],
+        "lat": 13.0827965,
+        "lon": 80.2707247,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5575,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707107,
+          13.0827795
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          415.0,
+          257.0,
+          456.0,
+          283.0
+        ],
+        "lat": 13.0827795,
+        "lon": 80.2707107,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.541,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707871,
+          13.0827386
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          498.0,
+          302.0,
+          539.0,
+          328.0
+        ],
+        "lat": 13.0827386,
+        "lon": 80.2707871,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5177,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707812,
+          13.0827772
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          496.0,
+          259.0,
+          527.0,
+          286.0
+        ],
+        "lat": 13.0827772,
+        "lon": 80.2707812,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4371,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705824,
+          13.0828066
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          278.0,
+          230.0,
+          318.0,
+          251.0
+        ],
+        "lat": 13.0828066,
+        "lon": 80.2705824,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3968,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703397,
+          13.0826132
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          0.0,
+          439.0,
+          48.0,
+          476.0
+        ],
+        "lat": 13.0826132,
+        "lon": 80.2703397,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3695,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707617,
+          13.0828593
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          476.0,
+          174.0,
+          503.0,
+          194.0
+        ],
+        "lat": 13.0828593,
+        "lon": 80.2707617,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3586,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706727,
+          13.0828607
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          385.0,
+          169.0,
+          405.0,
+          196.0
+        ],
+        "lat": 13.0828607,
+        "lon": 80.2706727,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3368,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270729,
+          13.0828214
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          443.0,
+          215.0,
+          467.0,
+          234.0
+        ],
+        "lat": 13.0828214,
+        "lon": 80.270729,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3254,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707361,
+          13.082841
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          448.0,
+          196.0,
+          477.0,
+          211.0
+        ],
+        "lat": 13.082841,
+        "lon": 80.2707361,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.318,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706437,
+          13.0828382
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          348.0,
+          198.0,
+          380.0,
+          215.0
+        ],
+        "lat": 13.0828382,
+        "lon": 80.2706437,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3152,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707815,
+          13.0827932
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          499.0,
+          242.0,
+          524.0,
+          268.0
+        ],
+        "lat": 13.0827932,
+        "lon": 80.2707815,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3082,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270559,
+          13.0826153
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          231.0,
+          433.0,
+          304.0,
+          477.0
+        ],
+        "lat": 13.0826153,
+        "lon": 80.270559,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2776,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706982,
+          13.0827544
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          405.0,
+          285.0,
+          439.0,
+          310.0
+        ],
+        "lat": 13.0827544,
+        "lon": 80.2706982,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2638,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707644,
+          13.0828527
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          479.0,
+          181.0,
+          506.0,
+          201.0
+        ],
+        "lat": 13.0828527,
+        "lon": 80.2707644,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2633,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705418,
+          13.082664
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          243.0,
+          387.0,
+          257.0,
+          411.0
+        ],
+        "lat": 13.082664,
+        "lon": 80.2705418,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2552,
+        "frame_id": 26,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2710551,
+          13.0827202
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          773.0,
+          315.0,
+          848.0,
+          356.0
+        ],
+        "lat": 13.0827202,
+        "lon": 80.2710551,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.8936,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706409,
+          13.0826666
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          326.0,
+          365.0,
+          392.0,
+          427.0
+        ],
+        "lat": 13.0826666,
+        "lon": 80.2706409,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.6825,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270623,
+          13.0826132
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          302.0,
+          437.0,
+          375.0,
+          478.0
+        ],
+        "lat": 13.0826132,
+        "lon": 80.270623,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5954,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706701,
+          13.0827269
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          366.0,
+          302.0,
+          417.0,
+          354.0
+        ],
+        "lat": 13.0827269,
+        "lon": 80.2706701,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5918,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705609,
+          13.0827909
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          253.0,
+          248.0,
+          296.0,
+          267.0
+        ],
+        "lat": 13.0827909,
+        "lon": 80.2705609,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5774,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706916,
+          13.0827799
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          394.0,
+          256.0,
+          436.0,
+          283.0
+        ],
+        "lat": 13.0827799,
+        "lon": 80.2706916,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5634,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707047,
+          13.0827969
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          407.0,
+          240.0,
+          451.0,
+          262.0
+        ],
+        "lat": 13.0827969,
+        "lon": 80.2707047,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.5187,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707678,
+          13.08274
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          478.0,
+          302.0,
+          517.0,
+          325.0
+        ],
+        "lat": 13.08274,
+        "lon": 80.2707678,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4619,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705433,
+          13.0826132
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          211.0,
+          437.0,
+          289.0,
+          478.0
+        ],
+        "lat": 13.0826132,
+        "lon": 80.2705433,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4195,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707603,
+          13.0827781
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          473.0,
+          258.0,
+          505.0,
+          285.0
+        ],
+        "lat": 13.0827781,
+        "lon": 80.2707603,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.4142,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705085,
+          13.0827585
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          183.0,
+          278.0,
+          251.0,
+          308.0
+        ],
+        "lat": 13.0827585,
+        "lon": 80.2705085,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3393,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707141,
+          13.08284
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          427.0,
+          196.0,
+          451.0,
+          213.0
+        ],
+        "lat": 13.08284,
+        "lon": 80.2707141,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3224,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706202,
+          13.0828382
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          322.0,
+          198.0,
+          356.0,
+          215.0
+        ],
+        "lat": 13.0828382,
+        "lon": 80.2706202,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3036,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707405,
+          13.0828602
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          453.0,
+          173.0,
+          481.0,
+          193.0
+        ],
+        "lat": 13.0828602,
+        "lon": 80.2707405,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3031,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270708,
+          13.0828214
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          421.0,
+          215.0,
+          444.0,
+          234.0
+        ],
+        "lat": 13.0828214,
+        "lon": 80.270708,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.3004,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706519,
+          13.0828611
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          363.0,
+          168.0,
+          383.0,
+          196.0
+        ],
+        "lat": 13.0828611,
+        "lon": 80.2706519,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2912,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707065,
+          13.0828108
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          415.0,
+          227.0,
+          447.0,
+          245.0
+        ],
+        "lat": 13.0828108,
+        "lon": 80.2707065,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2664,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706801,
+          13.0827554
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          386.0,
+          285.0,
+          419.0,
+          308.0
+        ],
+        "lat": 13.0827554,
+        "lon": 80.2706801,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2595,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705619,
+          13.0828061
+        ]
+      },
+      "properties": {
+        "class": "vehicle",
+        "bbox": [
+          255.0,
+          231.0,
+          297.0,
+          251.0
+        ],
+        "lat": 13.0828061,
+        "lon": 80.2705619,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2572,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707638,
+          13.0827144
+        ]
+      },
+      "properties": {
+        "class": "person",
+        "bbox": [
+          486.0,
+          327.0,
+          501.0,
+          357.0
+        ],
+        "lat": 13.0827144,
+        "lon": 80.2707638,
+        "timestamp": "2026-12-01T06:29:49.879435+00:00",
+        "confidence": 0.2518,
+        "frame_id": 28,
+        "source": "uav"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2687843,
+          13.0846118
+        ]
+      },
+      "properties": {
+        "class": "building_damage",
+        "bbox": [
+          90.0,
+          90.0,
+          145.0,
+          140.0
+        ],
+        "lat": 13.0846118,
+        "lon": 80.2687843,
+        "timestamp": "2026-12-01T06:29:50.925182+00:00",
+        "confidence": 0.9,
+        "frame_id": -1,
+        "source": "satellite"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2704441,
+          13.084544
+        ]
+      },
+      "properties": {
+        "class": "building_damage",
+        "bbox": [
+          210.0,
+          95.0,
+          265.0,
+          145.0
+        ],
+        "lat": 13.084544,
+        "lon": 80.2704441,
+        "timestamp": "2026-12-01T06:29:50.925182+00:00",
+        "confidence": 0.9,
+        "frame_id": -1,
+        "source": "satellite"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2688535,
+          13.0828966
+        ]
+      },
+      "properties": {
+        "class": "building_damage",
+        "bbox": [
+          95.0,
+          215.0,
+          150.0,
+          268.0
+        ],
+        "lat": 13.0828966,
+        "lon": 80.2688535,
+        "timestamp": "2026-12-01T06:29:50.925182+00:00",
+        "confidence": 0.82,
+        "frame_id": -1,
+        "source": "satellite"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2705824,
+          13.082883
+        ]
+      },
+      "properties": {
+        "class": "building_damage",
+        "bbox": [
+          220.0,
+          215.0,
+          275.0,
+          270.0
+        ],
+        "lat": 13.082883,
+        "lon": 80.2705824,
+        "timestamp": "2026-12-01T06:29:50.925182+00:00",
+        "confidence": 0.82,
+        "frame_id": -1,
+        "source": "satellite"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2723459,
+          13.0844423
+        ]
+      },
+      "properties": {
+        "class": "building_damage",
+        "bbox": [
+          345.0,
+          100.0,
+          405.0,
+          155.0
+        ],
+        "lat": 13.0844423,
+        "lon": 80.2723459,
+        "timestamp": "2026-12-01T06:29:50.925182+00:00",
+        "confidence": 0.91,
+        "frame_id": -1,
+        "source": "satellite"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2723667,
+          13.0828152
+        ]
+      },
+      "properties": {
+        "class": "building_damage",
+        "bbox": [
+          345.0,
+          220.0,
+          408.0,
+          275.0
+        ],
+        "lat": 13.0828152,
+        "lon": 80.2723667,
+        "timestamp": "2026-12-01T06:29:50.925182+00:00",
+        "confidence": 0.91,
+        "frame_id": -1,
+        "source": "satellite"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2724497,
+          13.0810187
+        ]
+      },
+      "properties": {
+        "class": "building_damage",
+        "bbox": [
+          350.0,
+          350.0,
+          415.0,
+          410.0
+        ],
+        "lat": 13.0810187,
+        "lon": 80.2724497,
+        "timestamp": "2026-12-01T06:29:50.925182+00:00",
+        "confidence": 0.91,
+        "frame_id": -1,
+        "source": "satellite"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.270617,
+          13.0809509
+        ]
+      },
+      "properties": {
+        "class": "building_damage",
+        "bbox": [
+          220.0,
+          355.0,
+          280.0,
+          415.0
+        ],
+        "lat": 13.0809509,
+        "lon": 80.270617,
+        "timestamp": "2026-12-01T06:29:50.925182+00:00",
+        "confidence": 0.91,
+        "frame_id": -1,
+        "source": "satellite"
+      }
+    }
+  ]
+}

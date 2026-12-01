@@ -1,0 +1,1053 @@
+{
+  "type": "FeatureCollection",
+  "data_origin": "synthetic",
+  "nodes": [
+    {
+      "id": "N_0_0",
+      "lat": 13.0863156,
+      "lon": 80.2670116
+    },
+    {
+      "id": "N_0_1",
+      "lat": 13.0863156,
+      "lon": 80.2688558
+    },
+    {
+      "id": "N_0_2",
+      "lat": 13.0863156,
+      "lon": 80.2707
+    },
+    {
+      "id": "N_0_3",
+      "lat": 13.0863156,
+      "lon": 80.2725442
+    },
+    {
+      "id": "N_0_4",
+      "lat": 13.0863156,
+      "lon": 80.2743884
+    },
+    {
+      "id": "N_1_0",
+      "lat": 13.0845078,
+      "lon": 80.2670116
+    },
+    {
+      "id": "N_1_1",
+      "lat": 13.0845078,
+      "lon": 80.2688558
+    },
+    {
+      "id": "N_1_2",
+      "lat": 13.0845078,
+      "lon": 80.2707
+    },
+    {
+      "id": "N_1_3",
+      "lat": 13.0845078,
+      "lon": 80.2725442
+    },
+    {
+      "id": "N_1_4",
+      "lat": 13.0845078,
+      "lon": 80.2743884
+    },
+    {
+      "id": "N_2_0",
+      "lat": 13.0827,
+      "lon": 80.2670116
+    },
+    {
+      "id": "N_2_1",
+      "lat": 13.0827,
+      "lon": 80.2688558
+    },
+    {
+      "id": "N_2_2",
+      "lat": 13.0827,
+      "lon": 80.2707
+    },
+    {
+      "id": "N_2_3",
+      "lat": 13.0827,
+      "lon": 80.2725442
+    },
+    {
+      "id": "N_2_4",
+      "lat": 13.0827,
+      "lon": 80.2743884
+    },
+    {
+      "id": "N_3_0",
+      "lat": 13.0808922,
+      "lon": 80.2670116
+    },
+    {
+      "id": "N_3_1",
+      "lat": 13.0808922,
+      "lon": 80.2688558
+    },
+    {
+      "id": "N_3_2",
+      "lat": 13.0808922,
+      "lon": 80.2707
+    },
+    {
+      "id": "N_3_3",
+      "lat": 13.0808922,
+      "lon": 80.2725442
+    },
+    {
+      "id": "N_3_4",
+      "lat": 13.0808922,
+      "lon": 80.2743884
+    },
+    {
+      "id": "N_4_0",
+      "lat": 13.0790844,
+      "lon": 80.2670116
+    },
+    {
+      "id": "N_4_1",
+      "lat": 13.0790844,
+      "lon": 80.2688558
+    },
+    {
+      "id": "N_4_2",
+      "lat": 13.0790844,
+      "lon": 80.2707
+    },
+    {
+      "id": "N_4_3",
+      "lat": 13.0790844,
+      "lon": 80.2725442
+    },
+    {
+      "id": "N_4_4",
+      "lat": 13.0790844,
+      "lon": 80.2743884
+    }
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_0_0",
+        "v": "N_0_1",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2670116,
+            13.0863156
+          ],
+          [
+            80.2688558,
+            13.0863156
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_0_0",
+        "v": "N_1_0",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2670116,
+            13.0863156
+          ],
+          [
+            80.2670116,
+            13.0845078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_0_1",
+        "v": "N_0_2",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2688558,
+            13.0863156
+          ],
+          [
+            80.2707,
+            13.0863156
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_0_1",
+        "v": "N_1_1",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2688558,
+            13.0863156
+          ],
+          [
+            80.2688558,
+            13.0845078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_0_2",
+        "v": "N_0_3",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2707,
+            13.0863156
+          ],
+          [
+            80.2725442,
+            13.0863156
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_0_2",
+        "v": "N_1_2",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2707,
+            13.0863156
+          ],
+          [
+            80.2707,
+            13.0845078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_0_3",
+        "v": "N_0_4",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2725442,
+            13.0863156
+          ],
+          [
+            80.2743884,
+            13.0863156
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_0_3",
+        "v": "N_1_3",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2725442,
+            13.0863156
+          ],
+          [
+            80.2725442,
+            13.0845078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_0_4",
+        "v": "N_1_4",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2743884,
+            13.0863156
+          ],
+          [
+            80.2743884,
+            13.0845078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_1_0",
+        "v": "N_1_1",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2670116,
+            13.0845078
+          ],
+          [
+            80.2688558,
+            13.0845078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_1_0",
+        "v": "N_2_0",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2670116,
+            13.0845078
+          ],
+          [
+            80.2670116,
+            13.0827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_1_1",
+        "v": "N_1_2",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2688558,
+            13.0845078
+          ],
+          [
+            80.2707,
+            13.0845078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_1_1",
+        "v": "N_2_1",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2688558,
+            13.0845078
+          ],
+          [
+            80.2688558,
+            13.0827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_1_2",
+        "v": "N_1_3",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2707,
+            13.0845078
+          ],
+          [
+            80.2725442,
+            13.0845078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_1_2",
+        "v": "N_2_2",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2707,
+            13.0845078
+          ],
+          [
+            80.2707,
+            13.0827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_1_3",
+        "v": "N_1_4",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2725442,
+            13.0845078
+          ],
+          [
+            80.2743884,
+            13.0845078
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_1_3",
+        "v": "N_2_3",
+        "length_m": 200.0,
+        "status": "blocked",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2725442,
+            13.0845078
+          ],
+          [
+            80.2725442,
+            13.0827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_1_4",
+        "v": "N_2_4",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2743884,
+            13.0845078
+          ],
+          [
+            80.2743884,
+            13.0827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_2_0",
+        "v": "N_2_1",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2670116,
+            13.0827
+          ],
+          [
+            80.2688558,
+            13.0827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_2_0",
+        "v": "N_3_0",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2670116,
+            13.0827
+          ],
+          [
+            80.2670116,
+            13.0808922
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_2_1",
+        "v": "N_2_2",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2688558,
+            13.0827
+          ],
+          [
+            80.2707,
+            13.0827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_2_1",
+        "v": "N_3_1",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2688558,
+            13.0827
+          ],
+          [
+            80.2688558,
+            13.0808922
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_2_2",
+        "v": "N_2_3",
+        "length_m": 200.0,
+        "status": "blocked",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2707,
+            13.0827
+          ],
+          [
+            80.2725442,
+            13.0827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_2_2",
+        "v": "N_3_2",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2707,
+            13.0827
+          ],
+          [
+            80.2707,
+            13.0808922
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_2_3",
+        "v": "N_2_4",
+        "length_m": 200.0,
+        "status": "flooded",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2725442,
+            13.0827
+          ],
+          [
+            80.2743884,
+            13.0827
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_2_3",
+        "v": "N_3_3",
+        "length_m": 200.0,
+        "status": "blocked",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2725442,
+            13.0827
+          ],
+          [
+            80.2725442,
+            13.0808922
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_2_4",
+        "v": "N_3_4",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2743884,
+            13.0827
+          ],
+          [
+            80.2743884,
+            13.0808922
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_3_0",
+        "v": "N_3_1",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2670116,
+            13.0808922
+          ],
+          [
+            80.2688558,
+            13.0808922
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_3_0",
+        "v": "N_4_0",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2670116,
+            13.0808922
+          ],
+          [
+            80.2670116,
+            13.0790844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_3_1",
+        "v": "N_3_2",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2688558,
+            13.0808922
+          ],
+          [
+            80.2707,
+            13.0808922
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_3_1",
+        "v": "N_4_1",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2688558,
+            13.0808922
+          ],
+          [
+            80.2688558,
+            13.0790844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_3_2",
+        "v": "N_3_3",
+        "length_m": 200.0,
+        "status": "flooded",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2707,
+            13.0808922
+          ],
+          [
+            80.2725442,
+            13.0808922
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_3_2",
+        "v": "N_4_2",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2707,
+            13.0808922
+          ],
+          [
+            80.2707,
+            13.0790844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_3_3",
+        "v": "N_3_4",
+        "length_m": 200.0,
+        "status": "flooded",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2725442,
+            13.0808922
+          ],
+          [
+            80.2743884,
+            13.0808922
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_3_3",
+        "v": "N_4_3",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2725442,
+            13.0808922
+          ],
+          [
+            80.2725442,
+            13.0790844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_3_4",
+        "v": "N_4_4",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2743884,
+            13.0808922
+          ],
+          [
+            80.2743884,
+            13.0790844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_4_0",
+        "v": "N_4_1",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2670116,
+            13.0790844
+          ],
+          [
+            80.2688558,
+            13.0790844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_4_1",
+        "v": "N_4_2",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2688558,
+            13.0790844
+          ],
+          [
+            80.2707,
+            13.0790844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_4_2",
+        "v": "N_4_3",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2707,
+            13.0790844
+          ],
+          [
+            80.2725442,
+            13.0790844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "u": "N_4_3",
+        "v": "N_4_4",
+        "length_m": 200.0,
+        "status": "open",
+        "data_origin": "synthetic"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2725442,
+            13.0790844
+          ],
+          [
+            80.2743884,
+            13.0790844
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Google Technology Integration Report
+
+Status of every Google service inspected directly in source files and installed environments (`.venv` Python `3.9.6`, `.venv-train` Python `3.11.18`).
+
+| Service | Status | Code & Environment Evidence | Missing Credentials / Incomplete Functionality | Offline Fallback |
+|---|---|---|---|---|
+| **Google Gemini API** | **Implemented, NOT live-tested** | `google-genai 1.47.0` installed in `.venv`; `agents/llm_client.py` calls `google.genai.Client` using `gemini-2.5-flash` (with `use_pro_planner=False` default, `max_output_tokens=256`, `TokenBudget`, `DiskLLMCache`). | `.env` missing; `GEMINI_API_KEY` empty; `DEMO_MODE=true`. Live API call & latency unverified. | Deterministic rule-based logic in `agents/pipeline_agents.py` + disk cache (`0` billable tokens). |
+| **Google Agent Development Kit (ADK)** | **Partially wired, NOT installed / NOT live-tested** | `agents/pipeline_agents.py` defines `LlmAgent` / `SequentialAgent` inside `try/except`; `google-adk` is **not installed** in `.venv` (Python `3.9.6` < `3.10` requirement) or `.venv-train`. | Requires Python `>= 3.10` runtime venv + `pip install google-adk` + `GEMINI_API_KEY`. | `OfflineOrchestrator` executes the same 5-agent sequence cleanly. |
+| **Google Earth Engine (GEE)** | **Partially implemented, NOT live-tested** | `earthengine-api 1.6.15` installed in `.venv`; `ingest/loaders.py` authenticates `ServiceAccountCredentials` and queries `COPERNICUS/S2_SR_HARMONIZED` size at Chennai (`[80.2707, 13.0827]`). | `EE_SERVICE_ACCOUNT`, `EE_PRIVATE_KEY_PATH`, `EE_PROJECT` unset. **Incomplete:** GeoTIFF download/clipping for pre/post pixel arrays is not implemented. | Loads local `data/samples/sat_before.png` & `sat_after.png`. |
+| **Google Maps Platform** | **Not configured / Incomplete** | `GOOGLE_MAPS_API_KEY` field exists in `config.py` / `.env.example`; `viz/visualize.py` renders via `folium` + `OpenStreetMap`. | `GOOGLE_MAPS_API_KEY` unset; Google Maps JS/Static tile layer not wired in `viz/visualize.py`. | Interactive Folium map using `OpenStreetMap` tiles (`outputs/disaster_map.html`). |

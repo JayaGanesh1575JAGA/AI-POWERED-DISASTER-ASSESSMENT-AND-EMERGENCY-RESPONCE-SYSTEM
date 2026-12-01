@@ -1,0 +1,16 @@
+.venv/
+.venv-train/
+.ultralytics/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/cache/
+data/raw/
+data/processed/
+runs/
+outputs/
+*.pt
+*.onnx
+!models/*.onnx
+.DS_Store

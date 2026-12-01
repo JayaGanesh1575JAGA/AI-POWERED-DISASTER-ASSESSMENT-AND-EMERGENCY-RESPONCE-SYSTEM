@@ -1,0 +1,41 @@
+{
+  "data_origin": "synthetic",
+  "facilities": [
+    {
+      "id": "N_0_0",
+      "name": "Chennai General Hospital",
+      "type": "hospital",
+      "node_id": "N_0_0",
+      "lat": 13.0863156,
+      "lon": 80.2670116,
+      "capacity": 120
+    },
+    {
+      "id": "N_0_3",
+      "name": "North Chennai Relief Shelter",
+      "type": "shelter",
+      "node_id": "N_0_3",
+      "lat": 13.0863156,
+      "lon": 80.2725442,
+      "capacity": 800
+    },
+    {
+      "id": "N_4_4",
+      "name": "Chennai Port Helipad",
+      "type": "helipad",
+      "node_id": "N_4_4",
+      "lat": 13.0790844,
+      "lon": 80.2743884,
+      "capacity": 4
+    },
+    {
+      "id": "N_1_0",
+      "name": "NDRF Chennai Base Depot",
+      "type": "depot",
+      "node_id": "N_1_0",
+      "lat": 13.0845078,
+      "lon": 80.2670116,
+      "capacity": 50
+    }
+  ]
+}

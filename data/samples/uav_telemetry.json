@@ -1,0 +1,320 @@
+{
+  "data_origin": "synthetic",
+  "frames": [
+    {
+      "frame_id": 0,
+      "timestamp": "2026-12-01T09:00:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0000.png",
+      "pose": {
+        "lat": 13.082609609578641,
+        "lon": 80.27056168578459,
+        "alt_m": 85.0,
+        "yaw_deg": 15.0,
+        "pitch_deg": -80.0,
+        "roll_deg": 0.0
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 1,
+      "timestamp": "2026-12-01T09:01:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0001.png",
+      "pose": {
+        "lat": 13.082622264237632,
+        "lon": 80.27058197186952,
+        "alt_m": 85.7788366846173,
+        "yaw_deg": 16.5,
+        "pitch_deg": -80.08932702174879,
+        "roll_deg": 0.7191383079063045
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 2,
+      "timestamp": "2026-12-01T09:02:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0002.png",
+      "pose": {
+        "lat": 13.082634918896622,
+        "lon": 80.27060225795445,
+        "alt_m": 86.43471218179904,
+        "yaw_deg": 18.0,
+        "pitch_deg": -80.34932877018065,
+        "roll_deg": 1.2622064772118446
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 3,
+      "timestamp": "2026-12-01T09:03:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0003.png",
+      "pose": {
+        "lat": 13.082647573555613,
+        "lon": 80.27062254403937,
+        "alt_m": 86.86407817193445,
+        "yaw_deg": 19.5,
+        "pitch_deg": -80.75678006345868,
+        "roll_deg": 1.4962424799060816
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 4,
+      "timestamp": "2026-12-01T09:04:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0004.png",
+      "pose": {
+        "lat": 13.082660228214603,
+        "lon": 80.2706428301243,
+        "alt_m": 86.99914720608301,
+        "yaw_deg": 21.0,
+        "pitch_deg": -81.27528449104665,
+        "roll_deg": 1.3639461402385225
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 5,
+      "timestamp": "2026-12-01T09:05:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0005.png",
+      "pose": {
+        "lat": 13.082672882873593,
+        "lon": 80.27066311620922,
+        "alt_m": 86.81859485365136,
+        "yaw_deg": 22.5,
+        "pitch_deg": -81.85852559666459,
+        "roll_deg": 0.8977082161559347
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 6,
+      "timestamp": "2026-12-01T09:06:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0006.png",
+      "pose": {
+        "lat": 13.082685537532583,
+        "lon": 80.27068340229415,
+        "alt_m": 86.3509263611023,
+        "yaw_deg": 24.0,
+        "pitch_deg": -82.45440418938617,
+        "roll_deg": 0.2116800120898008
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 7,
+      "timestamp": "2026-12-01T09:07:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0007.png",
+      "pose": {
+        "lat": 13.082698192191573,
+        "lon": 80.27070368837909,
+        "alt_m": 85.66997630031182,
+        "yaw_deg": 25.5,
+        "pitch_deg": -83.00969220919971,
+        "roll_deg": -0.5261748415344297
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 8,
+      "timestamp": "2026-12-01T09:08:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0008.png",
+      "pose": {
+        "lat": 13.082710846850564,
+        "lon": 80.270723974464,
+        "alt_m": 84.88325171314484,
+        "yaw_deg": 27.0,
+        "pitch_deg": -83.47478743108249,
+        "roll_deg": -1.1352037429618924
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 9,
+      "timestamp": "2026-12-01T09:09:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0009.png",
+      "pose": {
+        "lat": 13.082723501509554,
+        "lon": 80.27074426054894,
+        "alt_m": 84.1149591134103,
+        "yaw_deg": 28.5,
+        "pitch_deg": -83.80814428403413,
+        "roll_deg": -1.4662951764976455
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 10,
+      "timestamp": "2026-12-01T09:10:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0010.png",
+      "pose": {
+        "lat": 13.082736156168545,
+        "lon": 80.27076454663387,
+        "alt_m": 83.48639500938414,
+        "yaw_deg": 30.0,
+        "pitch_deg": -83.97998499320089,
+        "roll_deg": -1.4383864119947076
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 11,
+      "timestamp": "2026-12-01T09:11:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0011.png",
+      "pose": {
+        "lat": 13.082748810827535,
+        "lon": 80.27078483271879,
+        "alt_m": 83.09679585222096,
+        "yaw_deg": 31.5,
+        "pitch_deg": -83.97495953981773,
+        "roll_deg": -1.0583104883555878
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 12,
+      "timestamp": "2026-12-01T09:12:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0012.png",
+      "pose": {
+        "lat": 13.082761465486525,
+        "lon": 80.27080511880372,
+        "alt_m": 83.00767078232832,
+        "yaw_deg": 33.0,
+        "pitch_deg": -83.79351683266829,
+        "roll_deg": -0.4191232472983888
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 13,
+      "timestamp": "2026-12-01T09:13:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0013.png",
+      "pose": {
+        "lat": 13.082774120145515,
+        "lon": 80.27082540488865,
+        "alt_m": 83.2330906885597,
+        "yaw_deg": 34.5,
+        "pitch_deg": -83.45186460840029,
+        "roll_deg": 0.3226799821317233
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "frame_id": 14,
+      "timestamp": "2026-12-01T09:14:00Z",
+      "frame_path": "/Users/apple/Downloads/promtathon/data/samples/uav_frames/frame_0014.png",
+      "pose": {
+        "lat": 13.082786774804505,
+        "lon": 80.27084569097357,
+        "alt_m": 83.73746672425536,
+        "yaw_deg": 36.0,
+        "pitch_deg": -82.9805216426814,
+        "roll_deg": 0.9854798980781836
+      },
+      "intrinsics": {
+        "fx": 620.0,
+        "fy": 620.0,
+        "cx": 320.0,
+        "cy": 240.0,
+        "width": 640,
+        "height": 480
+      }
+    }
+  ]
+}
