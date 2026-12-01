@@ -36,8 +36,18 @@ def load_satellite_pair(
 
         generate_satellite_samples(s.sample_dir)
     meta = json.loads(meta_path.read_text())
-    meta["before_img"] = cv2.imread(meta["before_image"])
-    meta["after_img"] = cv2.imread(meta["after_image"])
+    before_p = Path(meta["before_image"])
+    after_p = Path(meta["after_image"])
+    if not before_p.exists():
+        before_p = s.sample_dir / before_p.name
+    if not after_p.exists():
+        after_p = s.sample_dir / after_p.name
+    meta["before_image"] = str(before_p)
+    meta["after_image"] = str(after_p)
+    meta["before_img"] = cv2.imread(str(before_p))
+    meta["after_img"] = cv2.imread(str(after_p))
+    if meta["before_img"] is None or meta["after_img"] is None:
+        raise FileNotFoundError(f"Satellite sample images missing in {s.sample_dir}")
     return meta
 
 
@@ -65,7 +75,12 @@ def load_uav_stream(settings: Optional[Settings] = None) -> Tuple[List[np.ndarra
 
     if not frames:
         for fid in sorted(telemetry_by_frame):
-            frames.append(cv2.imread(telemetry_by_frame[fid]["frame_path"]))
+            fp = Path(telemetry_by_frame[fid]["frame_path"])
+            if not fp.exists():
+                fp = s.sample_dir / "uav_frames" / fp.name
+            img = cv2.imread(str(fp))
+            if img is not None:
+                frames.append(img)
 
     return frames, telemetry_by_frame
 

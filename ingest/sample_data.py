@@ -98,8 +98,8 @@ def generate_satellite_samples(
     meta = {
         "data_origin": "synthetic",
         "style": "xBD + FloodNet synthetic sample",
-        "before_image": str(before_path),
-        "after_image": str(after_path),
+        "before_image": before_path.name,
+        "after_image": after_path.name,
         "center_lat": center_lat,
         "center_lon": center_lon,
         "gsd_m_per_px": 1.5,
@@ -213,7 +213,7 @@ def generate_uav_and_georef_samples(
             {
                 "frame_id": fid,
                 "timestamp": ts,
-                "frame_path": str(frame_path),
+                "frame_path": f"uav_frames/{frame_path.name}",
                 "pose": {
                     "lat": pose.lat,
                     "lon": pose.lon,

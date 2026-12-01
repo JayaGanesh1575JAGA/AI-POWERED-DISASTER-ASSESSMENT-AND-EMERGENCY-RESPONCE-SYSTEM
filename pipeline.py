@@ -14,14 +14,14 @@ import numpy as np
 
 from agents.pipeline_agents import Orchestrator
 from config import Settings, get_settings
-from detect.damage import classify_building_damage
+from detect.damage import assess_disaster_indicators, classify_building_damage
 from detect.detector import ONNXObjectDetector
 from edge.pipeline import EdgeConfig, run_edge_inference
 from georef.georeference import georeference_batch
-from georef.positioning import resolve_positioning
+from georef.positioning import CHENNAI_BOUNDS, resolve_positioning
 from ingest.loaders import load_geo_layers, load_satellite_pair, load_uav_stream
 from ingest.sample_data import generate_all
-from planner.assigner import assign_resources_to_zones
+from planner.assigner import assign_resources_to_zones, build_incident_and_resource_plan
 from spatial.routing import analyze_spatial_access
 from store.storage import save_detections
 from viz.visualize import build_disaster_map, render_annotated_video
@@ -164,6 +164,14 @@ def run_pipeline(
     damage_results = classify_building_damage(
         sat["before_img"], sat["after_img"], sat["buildings"]
     )
+    damage_indicators = assess_disaster_indicators(
+        sat["before_img"],
+        sat["after_img"],
+        damage_results,
+        geo["roads"],
+        uav_frame=frames[0] if frames else None,
+        models_dir=s.models_dir,
+    )
 
     # 3. Georeference UAV detections
     uav_georef = georeference_batch(raw_uav_dets, telemetry, ground_alt_m=0.0)
@@ -188,9 +196,12 @@ def run_pipeline(
         uav_georef, damage_results, spatial_summary, geo["population"], geo["resources"]
     )
 
-    # 7. Resource deployment plan
+    # 7. Resource deployment plan & incident tracking
     ranked_zones = agent_out["agents"]["PriorityAgent"].get("ranked_zones", [])
     assignments = assign_resources_to_zones(ranked_zones, spatial_summary, geo["resources"])
+    incident_plan = build_incident_and_resource_plan(
+        ranked_zones, spatial_summary, geo["resources"], uav_georef, damage_results, assignments
+    )
 
     # 8. Visualizations
     video_out = render_annotated_video(
@@ -209,6 +220,65 @@ def run_pipeline(
     )
 
     total_elapsed = max(1e-6, time.perf_counter() - t_start)
+    rank_map = {r["zone_id"]: r for r in ranked_zones}
+    map_data = {
+        "center": [pos.lat, pos.lon],
+        "bounds": CHENNAI_BOUNDS,
+        "roads": [
+            {
+                "u": f["properties"]["u"],
+                "v": f["properties"]["v"],
+                "status": f["properties"].get("status", "open"),
+                "coords": [[c[1], c[0]] for c in f["geometry"]["coordinates"]],
+            }
+            for f in geo["roads"].get("features", [])
+        ],
+        "facilities": geo["facilities"],
+        "zones": [
+            {
+                **z,
+                "tier": rank_map.get(z["zone_id"], {}).get("tier", "P3"),
+                "priority_score": rank_map.get(z["zone_id"], {}).get("priority_score", 0.0),
+            }
+            for z in geo["population"]
+        ],
+        "uav_detections": [
+            {
+                "class": d["class"],
+                "raw_class": d.get("raw_class", d["class"]),
+                "confidence": d.get("confidence", 0.0),
+                "frame_id": d.get("frame_id", 0),
+                "bbox": d["bbox"],
+                "lat": d["lat"],
+                "lon": d["lon"],
+            }
+            for d in uav_georef[:120]
+            if d.get("lat") is not None
+        ],
+        "damage_results": [
+            {
+                "id": d["id"],
+                "damage_level": d["damage_level"],
+                "change_score": d["change_score"],
+                "lat": d.get("lat"),
+                "lon": d.get("lon"),
+            }
+            for d in damage_results
+            if d.get("lat") is not None
+        ],
+        "routes": [
+            {
+                "zone_id": a["zone_id"],
+                "resource_name": a["resource_name"],
+                "transport_mode": a["transport_mode"],
+                "eta_min": a["eta_min"],
+                "coords": a.get("path_coords", []),
+            }
+            for a in assignments
+            if len(a.get("path_coords") or []) >= 2
+        ],
+    }
+
     result = {
         "data_origin": f"uav={uav_origin}; gis_and_satellite=synthetic",
         "model_used": model_label,
@@ -230,6 +300,11 @@ def run_pipeline(
             "map_html": str(map_out_path),
             "usage_json": str(s.outputs_dir / "usage.json"),
         },
+        "uav_detections": uav_georef[:200],
+        "uav_telemetry_sample": telemetry.get(0, {}),
+        "damage_indicators": damage_indicators,
+        "incident_plan": incident_plan,
+        "map_data": map_data,
         "spatial_summary": spatial_summary,
         "agents": agent_out["agents"],
         "adk_meta": agent_out["adk_meta"],

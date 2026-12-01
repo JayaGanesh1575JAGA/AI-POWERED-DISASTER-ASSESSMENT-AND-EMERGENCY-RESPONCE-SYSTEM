@@ -1,8 +1,8 @@
 {
   "data_origin": "synthetic",
   "style": "xBD + FloodNet synthetic sample",
-  "before_image": "/Users/apple/Downloads/promtathon/data/samples/sat_before.png",
-  "after_image": "/Users/apple/Downloads/promtathon/data/samples/sat_after.png",
+  "before_image": "sat_before.png",
+  "after_image": "sat_after.png",
   "center_lat": 13.0827,
   "center_lon": 80.2707,
   "gsd_m_per_px": 1.5,

@@ -3,53 +3,114 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ISRO PromptWars — Chennai Disaster Assessment & Emergency Response</title>
+  <title>ISRO PromptWars — Chennai Disaster Assessment &amp; Emergency Response</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <style>
-    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --ok: #22c55e; --warn: #f59e0b; --err: #ef4444; border-color: #334155; }
+    :root {
+      --bg: #070d1a;
+      --bg2: #0d1629;
+      --card: #131f38;
+      --border: #263656;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #0284c7;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --err: #ef4444;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
-    header { padding: 1rem 1.5rem; border-bottom: 1px solid #334155; background: #0b1220; }
-    header h1 { margin: 0 0 .25rem 0; font-size: 1.35rem; }
-    header p { margin: 0; color: var(--muted); font-size: .88rem; }
-    .layout { display: grid; grid-template-columns: 320px 1fr; gap: 1rem; padding: 1rem 1.5rem; }
-    @media (max-width: 960px) { .layout { grid-template-columns: 1fr; } }
-    .card { background: var(--card); border: 1px solid #334155; border-radius: 10px; padding: 1rem; margin-bottom: 1rem; }
-    label { display: block; font-size: .82rem; color: var(--muted); margin-top: .65rem; }
-    input, select, button { width: 100%; margin-top: .25rem; padding: .5rem .65rem; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: var(--text); font-size: .9rem; }
+    body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    header { padding: .9rem 1.5rem; background: #040914; border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; }
+    header h1 { margin: 0; font-size: 1.25rem; letter-spacing: .01em; }
+    header p { margin: .15rem 0 0 0; color: var(--muted); font-size: .82rem; }
+    .pill { display: inline-block; padding: .25rem .6rem; border-radius: 999px; font-size: .75rem; font-weight: 600; background: #0c233a; color: var(--accent); border: 1px solid #1d4ed8; }
+    .pill.warn { background: #3b2606; color: #fbbf24; border-color: #b45309; }
+    .pill.ok { background: #052e16; color: #4ade80; border-color: #15803d; }
+
+    nav.tabs { display: flex; flex-wrap: wrap; gap: .35rem; padding: .6rem 1.5rem; background: var(--bg2); border-bottom: 1px solid var(--border); }
+    nav.tabs button { width: auto; margin: 0; padding: .42rem .75rem; border-radius: 6px; border: 1px solid transparent; background: transparent; color: var(--muted); font-size: .82rem; font-weight: 600; cursor: pointer; }
+    nav.tabs button:hover { color: var(--text); background: #1a2947; }
+    nav.tabs button.active { color: #fff; background: var(--accent2); border-color: var(--accent); }
+
+    .layout { display: grid; grid-template-columns: 310px 1fr; gap: 1rem; padding: 1rem 1.5rem; max-width: 1600px; margin: 0 auto; }
+    @media (max-width: 1024px) { .layout { grid-template-columns: 1fr; } }
+
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1rem; margin-bottom: 1rem; }
+    .card h2 { margin: 0 0 .65rem 0; font-size: 1rem; color: #e2e8f0; }
+    label { display: block; font-size: .8rem; color: var(--muted); margin-top: .6rem; }
+    input, select, button { width: 100%; margin-top: .25rem; padding: .5rem .65rem; border-radius: 6px; border: 1px solid #33486e; background: #091122; color: var(--text); font-size: .88rem; }
     input[type="checkbox"] { width: auto; margin-right: .45rem; }
-    .chk { display: flex; align-items: center; margin-top: .7rem; font-size: .86rem; color: var(--text); }
-    button.primary { background: #0284c7; border-color: #0ea5e9; font-weight: 600; cursor: pointer; margin-top: 1rem; }
+    .chk { display: flex; align-items: center; margin-top: .65rem; font-size: .84rem; color: var(--text); cursor: pointer; }
+    button.primary { background: var(--accent2); border-color: var(--accent); font-weight: 600; cursor: pointer; margin-top: .9rem; }
     button.primary:hover { background: #0369a1; }
-    button.secondary { background: #1e293b; border-color: #475569; cursor: pointer; width: auto; display: inline-block; margin-right: .5rem; }
-    .banner { padding: .7rem 1rem; border-radius: 8px; border-left: 4px solid var(--accent); background: #0c233a; margin-bottom: 1rem; font-size: .88rem; }
-    .banner.err { border-left-color: var(--err); background: #3b0d0d; }
+    button.primary:disabled { opacity: .55; cursor: not-allowed; }
+    button.secondary { background: #1b2c4d; border-color: #3b5380; cursor: pointer; width: auto; display: inline-block; margin: .25rem .4rem .25rem 0; padding: .45rem .8rem; font-size: .83rem; }
+    button.secondary:hover { background: #243963; }
+
+    .banner { padding: .65rem .9rem; border-radius: 8px; border-left: 4px solid var(--accent); background: #0c233a; margin-bottom: .9rem; font-size: .85rem; }
+    .banner.warn { border-left-color: var(--warn); background: #2c1d07; color: #fde68a; }
+    .banner.err { border-left-color: var(--err); background: #3b0d0d; color: #fecaca; }
+    .banner.ok { border-left-color: var(--ok); background: #062814; color: #bbf7d0; }
+
     .metrics { display: grid; grid-template-columns: repeat(5, 1fr); gap: .75rem; margin-bottom: 1rem; }
-    @media (max-width: 800px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
-    .metric { background: var(--card); border: 1px solid #334155; border-radius: 8px; padding: .75rem; }
-    .metric .k { font-size: .78rem; color: var(--muted); }
-    .metric .v { font-size: 1.3rem; font-weight: 700; margin-top: .15rem; }
-    .grid2 { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1rem; }
+    @media (max-width: 900px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+    .metric { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: .75rem; }
+    .metric .k { font-size: .75rem; color: var(--muted); }
+    .metric .v { font-size: 1.3rem; font-weight: 700; margin-top: .15rem; color: #f8fafc; }
+
+    .grid2 { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1rem; }
     @media (max-width: 960px) { .grid2 { grid-template-columns: 1fr; } }
-    iframe.map { width: 100%; height: 460px; border: 1px solid #334155; border-radius: 8px; background: #fff; }
-    img.preview { width: 100%; border-radius: 8px; border: 1px solid #334155; }
-    table { width: 100%; border-collapse: collapse; font-size: .84rem; margin-top: .5rem; }
-    th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid #334155; }
+
+    #mapContainer { position: relative; width: 100%; height: 430px; border-radius: 8px; border: 1px solid var(--border); overflow: hidden; background: #091326; }
+    #leafletMap { width: 100%; height: 100%; }
+    #tacticalCanvas { width: 100%; height: 100%; display: none; }
+    img.preview { width: 100%; max-height: 430px; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); background: #050a14; }
+
+    table { width: 100%; border-collapse: collapse; font-size: .82rem; margin-top: .4rem; }
+    th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(--border); }
     th { color: var(--muted); font-weight: 600; }
-    details { border: 1px solid #334155; border-radius: 6px; padding: .5rem .75rem; margin-top: .5rem; background: #0f172a; }
-    summary { cursor: pointer; font-weight: 600; font-size: .88rem; }
-    pre { overflow-x: auto; font-size: .78rem; color: #cbd5e1; margin: .5rem 0 0 0; }
+    .bar-row { display: flex; align-items: center; gap: .6rem; margin: .4rem 0; font-size: .82rem; }
+    .bar-lbl { width: 120px; color: var(--muted); }
+    .bar-track { flex: 1; height: 10px; background: #091122; border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
+    .bar-fill { height: 100%; background: var(--accent); }
+    details { border: 1px solid var(--border); border-radius: 6px; padding: .5rem .75rem; margin-top: .5rem; background: #091122; }
+    summary { cursor: pointer; font-weight: 600; font-size: .86rem; }
+    pre { overflow-x: auto; font-size: .76rem; color: #cbd5e1; margin: .5rem 0 0 0; }
+    .section-panel { display: none; }
+    .section-panel.active { display: block; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Chennai Disaster Assessment &amp; Emergency Response</h1>
-    <p>Configured demonstration AOI: Chennai, Tamil Nadu, India (13.0827, 80.2707) | NavIC-ready positioning with offline fallback (no GPS, GPRS positioning, or browser geolocation).</p>
+    <div>
+      <h1>Chennai Disaster Assessment &amp; Emergency Response</h1>
+      <p>Operational Demonstration Region: Chennai, Tamil Nadu (13.0827, 80.2707) | NavIC-ready positioning with offline control-point fallback (no GPS/GPRS/browser geolocation)</p>
+    </div>
+    <div>
+      <span class="pill" id="envBadge">Checking API...</span>
+      <span class="pill warn" id="confirmBadge">PENDING HUMAN CONFIRMATION</span>
+    </div>
   </header>
+
+  <nav class="tabs" id="navTabs" aria-label="Dashboard Sections">
+    <button type="button" class="active" data-tab="sec-main">1. Main Dashboard</button>
+    <button type="button" data-tab="sec-upload">2. Disaster Image Upload</button>
+    <button type="button" data-tab="sec-detect">3. AI Object Detection</button>
+    <button type="button" data-tab="sec-damage">4. Damage Assessment</button>
+    <button type="button" data-tab="sec-map">5. Geospatial Mapping</button>
+    <button type="button" data-tab="sec-plan">6. Resource Planning</button>
+    <button type="button" data-tab="sec-routes">7. Rescue Routes</button>
+    <button type="button" data-tab="sec-uav">8. UAV Frame Analysis</button>
+    <button type="button" data-tab="sec-reports">9. Reports &amp; Downloads</button>
+    <button type="button" data-tab="sec-health">10. System Health &amp; Settings</button>
+  </nav>
 
   <main class="layout">
     <aside class="card" aria-label="Assessment Controls">
-      <h2 style="margin-top:0;font-size:1rem;">Chennai AOI Controls</h2>
-      <label for="sector">Chennai Sector</label>
+      <h2>Chennai AOI &amp; Run Controls</h2>
+      <label for="sector">Chennai Operational Sector</label>
       <select id="sector">
         <option value="13.0827,80.2707|Chennai Central">Chennai Central (Default — 13.0827, 80.2707)</option>
         <option value="13.0012,80.2565|Adyar / Velachery Sector">Adyar / Velachery Sector (13.0012, 80.2565)</option>
@@ -60,95 +121,412 @@
 
       <div id="customCoords" style="display:none;">
         <label for="lat">Latitude (12.80 .. 13.28 N)</label>
-        <input id="lat" type="number" step="0.0001" value="13.0827" />
+        <input id="lat" type="text" value="13.0827" inputmode="decimal" />
         <label for="lon">Longitude (80.05 .. 80.36 E)</label>
-        <input id="lon" type="number" step="0.0001" value="80.2707" />
+        <input id="lon" type="text" value="80.2707" inputmode="decimal" />
         <label for="locName">Sector Label</label>
         <input id="locName" type="text" value="Custom Chennai Sector" />
       </div>
 
-      <label for="uavFile">Upload UAV Image (optional, &lt;4 MB)</label>
-      <input id="uavFile" type="file" accept=".jpg,.jpeg,.png,.mp4" />
-
-      <label for="modelChoice">Object Detection Model</label>
+      <label for="modelChoice">AI Detection Model</label>
       <select id="modelChoice">
         <option value="synthetic_cnn">Synthetic Demo CNN (disaster_detector.onnx)</option>
         <option value="visdrone_yolov8n">Real Fine-Tuned VisDrone YOLOv8n (visdrone_yolov8n.onnx)</option>
       </select>
 
+      <label for="uavFileSidebar">Quick UAV Image / Clip (&lt;4 MB)</label>
+      <input id="uavFileSidebar" type="file" accept=".jpg,.jpeg,.png,.mp4" />
+
       <label class="chk"><input id="useEdge" type="checkbox" /> Edge Optimization (stride=2, batch=4)</label>
       <label class="chk"><input id="useGee" type="checkbox" /> Try Google Earth Engine (offline fallback)</label>
 
       <button id="runBtn" class="primary" type="button">Run Assessment Pipeline</button>
-      <div id="errorBox" class="banner err" style="display:none;margin-top:.8rem;"></div>
+      <div id="loadingBox" class="banner" style="display:none;margin-top:.75rem;">Running ONNX detection, georeferencing &amp; routing...</div>
+      <div id="errorBox" class="banner err" style="display:none;margin-top:.75rem;"></div>
     </aside>
 
     <section>
       <div id="posBanner" class="banner">Initializing Chennai disaster assessment pipeline...</div>
       <p id="originLine" style="color:var(--muted);font-size:.82rem;margin:-.4rem 0 .8rem 0;"></p>
 
-      <div class="metrics">
-        <div class="metric"><div class="k">UAV Detections</div><div class="v" id="mDets">-</div></div>
-        <div class="metric"><div class="k">Damage Assessed</div><div class="v" id="mDmg">-</div></div>
-        <div class="metric"><div class="k">Detection FPS</div><div class="v" id="mFps">-</div></div>
-        <div class="metric"><div class="k">Latency / Frame</div><div class="v" id="mLat">-</div></div>
-        <div class="metric"><div class="k">LLM Tokens Used</div><div class="v" id="mTok">-</div></div>
-      </div>
-
-      <div class="grid2">
-        <div class="card">
-          <h2 style="margin-top:0;font-size:1rem;">Chennai Geospatial Situation &amp; Dispatch Map</h2>
-          <iframe id="mapFrame" class="map" title="Chennai Disaster Assessment Map"></iframe>
+      <!-- 1. Main Dashboard -->
+      <div id="sec-main" class="section-panel active">
+        <div class="metrics">
+          <div class="metric"><div class="k">UAV Detections</div><div class="v" id="mDets">-</div></div>
+          <div class="metric"><div class="k">Damage Assessed</div><div class="v" id="mDmg">-</div></div>
+          <div class="metric"><div class="k">Detection FPS</div><div class="v" id="mFps">-</div></div>
+          <div class="metric"><div class="k">Latency / Frame</div><div class="v" id="mLat">-</div></div>
+          <div class="metric"><div class="k">LLM Tokens Used</div><div class="v" id="mTok">-</div></div>
         </div>
-        <div class="card">
-          <h2 style="margin-top:0;font-size:1rem;">Annotated UAV Frame Preview</h2>
-          <img id="uavPreview" class="preview" alt="Annotated UAV detections preview" />
-          <div style="margin-top:.75rem;">
-            <button id="dlGeojson" class="secondary" type="button">Download detections.geojson</button>
-            <button id="dlCsv" class="secondary" type="button">Download detections.csv</button>
+        <div class="grid2">
+          <div class="card">
+            <h2>Incident Summary &amp; Human Confirmation</h2>
+            <div id="incidentSummaryBox"></div>
+          </div>
+          <div class="card">
+            <h2>Detection &amp; Damage Distribution</h2>
+            <div id="chartsBox"></div>
           </div>
         </div>
       </div>
 
-      <div class="grid2">
+      <!-- 2. Disaster Image Upload -->
+      <div id="sec-upload" class="section-panel">
         <div class="card">
-          <h2 style="margin-top:0;font-size:1rem;">Spatial Routing &amp; Zone Accessibility</h2>
-          <div id="spatialTbl"></div>
-        </div>
-        <div class="card">
-          <h2 style="margin-top:0;font-size:1rem;">Emergency Deployment Recommendations</h2>
-          <div id="dispatchTbl"></div>
+          <h2>Upload UAV Disaster Image or Clip</h2>
+          <p style="color:var(--muted);font-size:.85rem;">Accepted formats: <code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.mp4</code> (max 4 MB for Vercel serverless). Uploaded imagery automatically selects the real VisDrone-fine-tuned YOLOv8n ONNX model.</p>
+          <label for="uavFileTab">Select UAV Image / Video File</label>
+          <input id="uavFileTab" type="file" accept=".jpg,.jpeg,.png,.mp4" />
+          <div id="uploadInfo" class="banner" style="margin-top:.75rem;">No file uploaded yet — using built-in synthetic Chennai UAV feed.</div>
+          <button id="runUploadBtn" class="primary" type="button" style="max-width:260px;">Analyze Uploaded Media</button>
         </div>
       </div>
 
-      <div class="card">
-        <h2 style="margin-top:0;font-size:1rem;">Explainable Agent Execution Logs &amp; TokenBudget</h2>
-        <div id="agentLogs"></div>
+      <!-- 3. AI Object Detection -->
+      <div id="sec-detect" class="section-panel">
+        <div class="grid2">
+          <div class="card">
+            <h2>Annotated UAV Frame Preview</h2>
+            <img id="uavPreview" class="preview" alt="Annotated UAV detection preview" />
+          </div>
+          <div class="card">
+            <h2>Detected Objects (Class, Confidence &amp; BBox)</h2>
+            <div id="detTableBox" style="max-height:430px;overflow:auto;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Damage Assessment -->
+      <div id="sec-damage" class="section-panel">
+        <div class="card">
+          <h2>Satellite &amp; Infrastructure Damage Assessment</h2>
+          <div id="damageMethodBanner" class="banner warn"></div>
+          <div class="grid2">
+            <div id="damageIndicatorsBox"></div>
+            <div id="damageTableBox" style="max-height:360px;overflow:auto;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Geospatial Mapping -->
+      <div id="sec-map" class="section-panel">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;margin-bottom:.6rem;">
+            <h2 style="margin:0;">Chennai Geospatial Situation &amp; Dispatch Map</h2>
+            <button id="toggleMapView" class="secondary" type="button">Switch Map / Tactical Vector View</button>
+          </div>
+          <div id="mapContainer">
+            <div id="leafletMap"></div>
+            <canvas id="tacticalCanvas" width="900" height="430"></canvas>
+          </div>
+          <p style="color:var(--muted);font-size:.78rem;margin:.5rem 0 0 0;">Legend: Green=Open Road | Blue Dashed=Flooded Road | Red=Blocked Road | Orange/Blue Dots=Detections | Purple=Recommended Dispatch Routes</p>
+        </div>
+      </div>
+
+      <!-- 6. Emergency Resource Planning -->
+      <div id="sec-plan" class="section-panel">
+        <div class="card">
+          <h2>Emergency Resource Planning &amp; Availability Tracking</h2>
+          <div id="confirmBox" class="banner warn"></div>
+          <button id="confirmPlanBtn" class="secondary" type="button">Confirm Recommended Plan (Human Commander)</button>
+          <div class="grid2" style="margin-top:.75rem;">
+            <div><h3 style="font-size:.9rem;">Resource Inventory</h3><div id="inventoryTbl"></div></div>
+            <div><h3 style="font-size:.9rem;">Priority Zones &amp; Dispatch</h3><div id="dispatchTbl"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Rescue Route Planning -->
+      <div id="sec-routes" class="section-panel">
+        <div class="card">
+          <h2>Rescue Route Planning &amp; Accessibility</h2>
+          <div id="spatialTbl"></div>
+        </div>
+      </div>
+
+      <!-- 8. UAV Frame Analysis -->
+      <div id="sec-uav" class="section-panel">
+        <div class="card">
+          <h2>UAV Camera Geometry &amp; Georeferenced Detections</h2>
+          <div id="telemetryBox"></div>
+          <div id="georefTbl" style="max-height:360px;overflow:auto;margin-top:.75rem;"></div>
+        </div>
+      </div>
+
+      <!-- 9. Reports and Downloads -->
+      <div id="sec-reports" class="section-panel">
+        <div class="card">
+          <h2>Reports &amp; Downloads (Generated from Current Assessment)</h2>
+          <button id="dlCsv" class="secondary" type="button">Download Detections CSV</button>
+          <button id="dlGeojson" class="secondary" type="button">Download Detections GeoJSON</button>
+          <button id="dlPdf" class="secondary" type="button">Download Assessment PDF</button>
+          <button id="dlPng" class="secondary" type="button">Download Annotated UAV PNG</button>
+          <button id="dlIncident" class="secondary" type="button">Download Incident Summary (.txt)</button>
+          <button id="dlResources" class="secondary" type="button">Download Resource Allocation (.csv)</button>
+          <pre id="reportPreview" style="margin-top:1rem;padding:.75rem;border:1px solid var(--border);border-radius:8px;background:#091122;max-height:340px;overflow:auto;"></pre>
+        </div>
+      </div>
+
+      <!-- 10. System Health and Settings -->
+      <div id="sec-health" class="section-panel">
+        <div class="grid2">
+          <div class="card">
+            <h2>System Health, Models &amp; Environment</h2>
+            <pre id="healthJson">Loading...</pre>
+          </div>
+          <div class="card">
+            <h2>Explainable Agent Execution Logs &amp; TokenBudget</h2>
+            <div id="agentLogs"></div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <script>
     let latestData = null;
+    let activeFile = null;
+    let leafletMap = null;
+    let leafletLayerGroup = null;
+    let forceVectorMap = false;
+
     const sectorEl = document.getElementById("sector");
     const customEl = document.getElementById("customCoords");
-    const uavFileEl = document.getElementById("uavFile");
     const modelEl = document.getElementById("modelChoice");
     const errEl = document.getElementById("errorBox");
+    const loadingEl = document.getElementById("loadingBox");
+
+    // Tab navigation (always visible + keeps map responsive when switching to Map tab)
+    document.querySelectorAll("#navTabs button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#navTabs button").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".section-panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        const panel = document.getElementById(btn.dataset.tab);
+        if (panel) panel.classList.add("active");
+        if (btn.dataset.tab === "sec-map" && latestData && latestData.map_data) {
+          setTimeout(() => renderMap(latestData.map_data), 50);
+        }
+      });
+    });
 
     sectorEl.addEventListener("change", () => {
       customEl.style.display = sectorEl.value === "custom" ? "block" : "none";
     });
-    uavFileEl.addEventListener("change", () => {
-      if (uavFileEl.files.length > 0) modelEl.value = "visdrone_yolov8n";
-    });
+
+    function handleFilePicked(inputEl) {
+      if (!inputEl.files || !inputEl.files.length) return;
+      const f = inputEl.files[0];
+      if (f.size > 4 * 1024 * 1024) {
+        errEl.textContent = "File exceeds 4 MB Vercel serverless limit. Please choose a smaller image.";
+        errEl.style.display = "block";
+        inputEl.value = "";
+        return;
+      }
+      errEl.style.display = "none";
+      activeFile = f;
+      modelEl.value = "visdrone_yolov8n";
+      document.getElementById("uploadInfo").textContent = `Selected: ${f.name} (${(f.size / 1024).toFixed(1)} KB) — switched model to Real Fine-Tuned VisDrone YOLOv8n.`;
+    }
+    document.getElementById("uavFileSidebar").addEventListener("change", e => handleFilePicked(e.target));
+    document.getElementById("uavFileTab").addEventListener("change", e => handleFilePicked(e.target));
+
+    async function safeFetchJson(url, opts) {
+      const resp = await fetch(url, opts);
+      const raw = await resp.text();
+      let parsed = null;
+      try {
+        parsed = raw ? JSON.parse(raw) : {};
+      } catch (_err) {
+        const snippet = raw.replace(/<[^>]+>/g, " ").trim().slice(0, 180);
+        throw new Error(`Server returned non-JSON response (${resp.status}): ${snippet || "Empty body"}`);
+      }
+      if (!resp.ok) {
+        throw new Error(parsed.detail || `Request failed with HTTP ${resp.status}`);
+      }
+      return parsed;
+    }
+
+    function escapeHtml(val) {
+      return String(val ?? "-").replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[ch]));
+    }
 
     function renderTable(cols, rows) {
-      if (!rows || !rows.length) return "<p style='color:var(--muted)'>No records.</p>";
-      const head = cols.map(c => `<th>${c}</th>`).join("");
-      const body = rows.map(r => `<tr>${cols.map(c => `<td>${r[c] ?? "-"}</td>`).join("")}</tr>`).join("");
+      if (!rows || !rows.length) return "<p style='color:var(--muted);font-size:.82rem;'>No records.</p>";
+      const head = cols.map(c => `<th>${escapeHtml(c)}</th>`).join("");
+      const body = rows.map(r => `<tr>${cols.map(c => `<td>${escapeHtml(r[c])}</td>`).join("")}</tr>`).join("");
       return `<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
     }
+
+    function renderCharts(data) {
+      const counts = {};
+      (data.uav_detections || []).forEach(d => { counts[d.class] = (counts[d.class] || 0) + 1; });
+      const entries = Object.entries(counts);
+      const maxVal = Math.max(1, ...entries.map(e => e[1]));
+      const bars = entries.length
+        ? entries.map(([k, v]) => `<div class="bar-row"><span class="bar-lbl">${escapeHtml(k)}</span><div class="bar-track"><div class="bar-fill" style="width:${Math.round((v / maxVal) * 100)}%"></div></div><span>${v}</span></div>`).join("")
+        : "<p style='color:var(--muted);font-size:.82rem;'>No UAV objects detected.</p>";
+      const bSum = data.damage_indicators?.building_summary || {};
+      document.getElementById("chartsBox").innerHTML = bars + `<p style="color:var(--muted);font-size:.8rem;margin-top:.75rem;">Satellite Buildings: Severe/Destroyed=${bSum.severe_or_destroyed ?? 0}, Minor=${bSum.minor_damage ?? 0}, Intact=${bSum.no_damage ?? 0}</p>`;
+    }
+
+    function drawTacticalCanvas(mapData) {
+      const canvas = document.getElementById("tacticalCanvas");
+      const ctx = canvas.getContext("2d");
+      const W = canvas.width, H = canvas.height;
+      ctx.fillStyle = "#081224";
+      ctx.fillRect(0, 0, W, H);
+
+      const pts = [];
+      (mapData.roads || []).forEach(r => (r.coords || []).forEach(c => pts.push(c)));
+      (mapData.zones || []).forEach(z => pts.push([z.lat, z.lon]));
+      if (!pts.length) pts.push(mapData.center || [13.0827, 80.2707]);
+
+      const lats = pts.map(p => p[0]), lons = pts.map(p => p[1]);
+      const minLat = Math.min(...lats) - 0.001, maxLat = Math.max(...lats) + 0.001;
+      const minLon = Math.min(...lons) - 0.001, maxLon = Math.max(...lons) + 0.001;
+      const toXY = (lat, lon) => [
+        40 + ((lon - minLon) / Math.max(1e-6, maxLon - minLon)) * (W - 80),
+        H - 40 - ((lat - minLat) / Math.max(1e-6, maxLat - minLat)) * (H - 80),
+      ];
+
+      ctx.strokeStyle = "#172542";
+      ctx.lineWidth = 1;
+      for (let gx = 40; gx < W; gx += 80) { ctx.beginPath(); ctx.moveTo(gx, 20); ctx.lineTo(gx, H - 20); ctx.stroke(); }
+      for (let gy = 20; gy < H; gy += 60) { ctx.beginPath(); ctx.moveTo(20, gy); ctx.lineTo(W - 20, gy); ctx.stroke(); }
+
+      const roadColor = { open: "#22c55e", flooded: "#38bdf8", blocked: "#ef4444" };
+      (mapData.roads || []).forEach(r => {
+        if (!r.coords || r.coords.length < 2) return;
+        const [x1, y1] = toXY(r.coords[0][0], r.coords[0][1]);
+        const [x2, y2] = toXY(r.coords[1][0], r.coords[1][1]);
+        ctx.strokeStyle = roadColor[r.status] || "#94a3b8";
+        ctx.lineWidth = r.status === "open" ? 2 : 3;
+        ctx.setLineDash(r.status === "flooded" ? [6, 4] : []);
+        ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+      });
+      ctx.setLineDash([]);
+
+      (mapData.routes || []).forEach(rt => {
+        if (!rt.coords || rt.coords.length < 2) return;
+        ctx.strokeStyle = "#c084fc"; ctx.lineWidth = 3;
+        ctx.beginPath();
+        rt.coords.forEach((c, idx) => {
+          const [x, y] = toXY(c[0], c[1]);
+          if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        });
+        ctx.stroke();
+      });
+
+      (mapData.zones || []).forEach(z => {
+        const [x, y] = toXY(z.lat, z.lon);
+        ctx.fillStyle = z.tier === "P1" ? "rgba(239,68,68,0.28)" : "rgba(245,158,11,0.24)";
+        ctx.strokeStyle = z.tier === "P1" ? "#ef4444" : "#f59e0b";
+        ctx.beginPath(); ctx.arc(x, y, 18, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = "#f8fafc"; ctx.font = "11px sans-serif";
+        ctx.fillText(`${z.zone_id} (${z.tier})`, x + 20, y + 4);
+      });
+
+      (mapData.facilities || []).forEach(f => {
+        const [x, y] = toXY(f.lat, f.lon);
+        ctx.fillStyle = "#38bdf8"; ctx.fillRect(x - 5, y - 5, 10, 10);
+        ctx.fillStyle = "#bae6fd"; ctx.font = "10px sans-serif"; ctx.fillText(f.name, x + 8, y - 4);
+      });
+
+      (mapData.uav_detections || []).forEach(d => {
+        const [x, y] = toXY(d.lat, d.lon);
+        ctx.fillStyle = d.class === "person" ? "#fb923c" : "#60a5fa";
+        ctx.beginPath(); ctx.arc(x, y, 3.5, 0, Math.PI * 2); ctx.fill();
+      });
+
+      ctx.fillStyle = "#94a3b8"; ctx.font = "11px monospace";
+      ctx.fillText(`Tactical WGS84 Vector View — Center: ${(mapData.center || [13.0827, 80.2707]).join(", ")}`, 16, 18);
+    }
+
+    function renderMap(mapData) {
+      if (!mapData) return;
+      const leafletDiv = document.getElementById("leafletMap");
+      const canvasEl = document.getElementById("tacticalCanvas");
+
+      if (forceVectorMap || typeof L === "undefined") {
+        leafletDiv.style.display = "none";
+        canvasEl.style.display = "block";
+        drawTacticalCanvas(mapData);
+        return;
+      }
+
+      leafletDiv.style.display = "block";
+      canvasEl.style.display = "none";
+      const center = mapData.center || [13.0827, 80.2707];
+      if (!leafletMap) {
+        leafletMap = L.map("leafletMap").setView(center, 16);
+        const tiles = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          attribution: "&copy; OpenStreetMap contributors",
+          maxZoom: 19,
+        });
+        tiles.on("tileerror", () => {
+          // Keep Leaflet vector layers visible with clean dark grid background if OSM tiles are blocked
+          leafletDiv.style.background = "#091326";
+        });
+        tiles.addTo(leafletMap);
+        leafletLayerGroup = L.layerGroup().addTo(leafletMap);
+      } else {
+        leafletMap.setView(center, 16);
+        leafletLayerGroup.clearLayers();
+      }
+
+      const roadColor = { open: "#22c55e", flooded: "#38bdf8", blocked: "#ef4444" };
+      (mapData.roads || []).forEach(r => {
+        L.polyline(r.coords, {
+          color: roadColor[r.status] || "#94a3b8",
+          weight: r.status === "open" ? 3 : 4,
+          dashArray: r.status === "flooded" ? "6,6" : null,
+        }).bindTooltip(`Road ${r.u}-${r.v}: ${r.status}`).addTo(leafletLayerGroup);
+      });
+
+      (mapData.facilities || []).forEach(f => {
+        L.circleMarker([f.lat, f.lon], { radius: 7, color: "#38bdf8", fillColor: "#0284c7", fillOpacity: 0.9 })
+          .bindTooltip(`${f.name} (${f.type})`).addTo(leafletLayerGroup);
+      });
+
+      (mapData.zones || []).forEach(z => {
+        const c = z.tier === "P1" ? "#ef4444" : (z.tier === "P2" ? "#f59e0b" : "#eab308");
+        L.circle([z.lat, z.lon], { radius: 55, color: c, fillOpacity: 0.22 })
+          .bindTooltip(`${z.zone_id} | ${z.tier} | score=${z.priority_score} | pop=${z.estimated_population}`).addTo(leafletLayerGroup);
+      });
+
+      (mapData.damage_results || []).forEach(d => {
+        const c = d.damage_level === "destroyed" ? "#991b1b" : (d.damage_level === "major-damage" ? "#ef4444" : (d.damage_level === "minor-damage" ? "#f59e0b" : "#22c55e"));
+        L.circleMarker([d.lat, d.lon], { radius: 5, color: c, fillOpacity: 0.85 })
+          .bindTooltip(`Building ${d.id}: ${d.damage_level} (${d.change_score})`).addTo(leafletLayerGroup);
+      });
+
+      (mapData.uav_detections || []).forEach(d => {
+        L.circleMarker([d.lat, d.lon], { radius: 4, color: d.class === "person" ? "#fb923c" : "#60a5fa", fillOpacity: 0.9 })
+          .bindTooltip(`UAV ${d.raw_class || d.class} (${d.confidence})`).addTo(leafletLayerGroup);
+      });
+
+      (mapData.routes || []).forEach(rt => {
+        L.polyline(rt.coords, { color: "#c084fc", weight: 4, opacity: 0.9 })
+          .bindTooltip(`Route: ${rt.resource_name} -> ${rt.zone_id} (${rt.transport_mode}, ETA ${rt.eta_min}m)`).addTo(leafletLayerGroup);
+      });
+
+      setTimeout(() => leafletMap && leafletMap.invalidateSize(), 60);
+    }
+
+    document.getElementById("toggleMapView").addEventListener("click", () => {
+      forceVectorMap = !forceVectorMap;
+      if (latestData && latestData.map_data) renderMap(latestData.map_data);
+    });
+
+    document.getElementById("confirmPlanBtn").addEventListener("click", () => {
+      const b = document.getElementById("confirmBadge");
+      b.textContent = "HUMAN COMMANDER CONFIRMED";
+      b.className = "pill ok";
+      const cb = document.getElementById("confirmBox");
+      cb.className = "banner ok";
+      cb.textContent = "Incident plan acknowledged by operator (human confirmation recorded in session).";
+    });
 
     function downloadText(filename, content, mime) {
       const blob = new Blob([content], { type: mime });
@@ -158,11 +536,38 @@
       URL.revokeObjectURL(url);
     }
 
-    document.getElementById("dlGeojson").onclick = () => latestData && downloadText("detections.geojson", latestData.geojson, "application/geo+json");
-    document.getElementById("dlCsv").onclick = () => latestData && downloadText("detections.csv", latestData.csv, "text/csv");
+    function downloadBase64(filename, b64, mime) {
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const blob = new Blob([bytes], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    document.getElementById("dlCsv").onclick = () => latestData && downloadText("detections.csv", latestData.csv || "", "text/csv");
+    document.getElementById("dlGeojson").onclick = () => latestData && downloadText("detections.geojson", latestData.geojson || "{}", "application/geo+json");
+    document.getElementById("dlPdf").onclick = () => latestData?.assessment_pdf_b64 && downloadBase64("chennai_disaster_assessment.pdf", latestData.assessment_pdf_b64, "application/pdf");
+    document.getElementById("dlPng").onclick = () => latestData?.annotated_preview_b64 && downloadBase64("annotated_uav_frame.png", latestData.annotated_preview_b64, "image/png");
+    document.getElementById("dlIncident").onclick = () => latestData && downloadText("incident_summary.txt", latestData.incident_summary_text || "", "text/plain");
+    document.getElementById("dlResources").onclick = () => latestData && downloadText("resource_allocation_report.csv", latestData.resource_allocation_csv || "", "text/csv");
+
+    async function loadHealthStatus() {
+      try {
+        const [st, mods] = await Promise.all([safeFetchJson("/api/status"), safeFetchJson("/api/models")]);
+        document.getElementById("envBadge").textContent = `${st.environment} | OK`;
+        document.getElementById("healthJson").textContent = JSON.stringify({ status: st, models: mods }, null, 2);
+      } catch (e) {
+        document.getElementById("envBadge").textContent = "API Warning";
+        document.getElementById("healthJson").textContent = e.message;
+      }
+    }
 
     async function runAssess() {
       errEl.style.display = "none";
+      loadingEl.style.display = "block";
       const btn = document.getElementById("runBtn");
       btn.disabled = true; btn.textContent = "Running assessment...";
 
@@ -170,49 +575,78 @@
         const fd = new FormData();
         let lat = 13.0827, lon = 80.2707, locName = "Chennai Central";
         if (sectorEl.value === "custom") {
-          lat = parseFloat(document.getElementById("lat").value);
-          lon = parseFloat(document.getElementById("lon").value);
+          lat = Number(document.getElementById("lat").value);
+          lon = Number(document.getElementById("lon").value);
           locName = document.getElementById("locName").value || "Custom Chennai Sector";
         } else {
           const [coords, name] = sectorEl.value.split("|");
           [lat, lon] = coords.split(",").map(Number);
           locName = name;
         }
+        if (!Number.isFinite(lat) || !Number.isFinite(lon)) {
+          throw new Error("Invalid numeric latitude or longitude.");
+        }
+        if (lat < 12.80 || lat > 13.28 || lon < 80.05 || lon > 80.36) {
+          throw new Error(`Coordinates (${lat}, ${lon}) are outside supported Chennai AOI (12.80..13.28 N, 80.05..80.36 E).`);
+        }
+
         fd.append("target_lat", String(lat));
         fd.append("target_lon", String(lon));
         fd.append("location_name", locName);
         fd.append("model_choice", modelEl.value);
         fd.append("use_edge", document.getElementById("useEdge").checked ? "true" : "false");
         fd.append("use_gee", document.getElementById("useGee").checked ? "true" : "false");
+        if (activeFile) fd.append("file", activeFile);
 
-        if (uavFileEl.files.length > 0) {
-          const file = uavFileEl.files[0];
-          if (file.size > 4 * 1024 * 1024) {
-            throw new Error("Uploaded file exceeds 4 MB Vercel serverless limit. Use a smaller image or run locally with Streamlit.");
-          }
-          fd.append("file", file);
-        }
-
-        const resp = await fetch("/api/assess", { method: "POST", body: fd });
-        const data = await resp.json();
-        if (!resp.ok) throw new Error(data.detail || "Assessment failed");
+        const data = await safeFetchJson("/api/assess", { method: "POST", body: fd });
         latestData = data;
 
         const p = data.positioning || {};
         document.getElementById("posBanner").textContent = `Positioning: ${p.label || "Offline"} | AOI: ${p.location_name} (${p.lat}, ${p.lon})`;
-        document.getElementById("originLine").textContent = `Data Origin: ${data.data_origin} | Detector: ${data.model_used}`;
+        document.getElementById("originLine").textContent = `Data Origin: ${data.data_origin} | Active Detector: ${data.model_used}`;
 
-        const m = data.metrics;
-        document.getElementById("mDets").textContent = m.uav_detections;
-        document.getElementById("mDmg").textContent = m.damage_assessments;
-        document.getElementById("mFps").textContent = m.detection_fps;
-        document.getElementById("mLat").textContent = `${m.detection_latency_ms} ms`;
-        document.getElementById("mTok").textContent = m.tokens_used;
+        const m = data.metrics || {};
+        document.getElementById("mDets").textContent = m.uav_detections ?? 0;
+        document.getElementById("mDmg").textContent = m.damage_assessments ?? 0;
+        document.getElementById("mFps").textContent = m.detection_fps ?? 0;
+        document.getElementById("mLat").textContent = `${m.detection_latency_ms ?? 0} ms`;
+        document.getElementById("mTok").textContent = m.tokens_used ?? 0;
 
-        document.getElementById("mapFrame").srcdoc = data.map_html || "";
+        // 1. Main Incident Summary + Charts
+        const inc = data.incident_plan || {};
+        const sc = inc.summary_counts || {};
+        document.getElementById("incidentSummaryBox").innerHTML = `
+          <p style="font-size:.86rem;margin:0 0 .5rem 0;"><strong>Incident ID:</strong> ${escapeHtml(inc.incident_id)} | <strong>Status:</strong> ${escapeHtml(inc.status)}</p>
+          <p style="font-size:.83rem;color:var(--muted);margin:0 0 .5rem 0;">${escapeHtml(inc.notice)}</p>
+          <p style="font-size:.84rem;margin:0;">P1 Zones: <b>${sc.p1_critical_zones ?? 0}</b> | People Detected: <b>${sc.uav_people_detected ?? 0}</b> | Vehicles: <b>${sc.uav_vehicles_detected ?? 0}</b> | Severe Buildings: <b>${sc.severe_or_destroyed_buildings ?? 0}</b></p>`;
+        renderCharts(data);
+
+        // 3. Detection preview & table
         if (data.annotated_preview_b64) {
           document.getElementById("uavPreview").src = `data:image/png;base64,${data.annotated_preview_b64}`;
         }
+        const detRows = (data.uav_detections || []).slice(0, 60).map(d => ({
+          frame: d.frame_id,
+          class: d.raw_class || d.class,
+          conf: d.confidence,
+          bbox: JSON.stringify(d.bbox),
+        }));
+        document.getElementById("detTableBox").innerHTML = renderTable(["frame", "class", "conf", "bbox"], detRows);
+
+        // 4. Damage assessment
+        const di = data.damage_indicators || {};
+        const ext = di.model_extension_status || {};
+        document.getElementById("damageMethodBanner").textContent = `Method: ${di.assessment_method || "image_processing_heuristic"} — ${ext.note || ""}`;
+        document.getElementById("damageIndicatorsBox").innerHTML = `<pre>${escapeHtml(JSON.stringify({ building_summary: di.building_summary, flood_indicators: di.flood_indicators, structural_indicators: di.structural_indicators, road_infrastructure_impact: di.road_infrastructure_impact, unavailable_models: ext.unavailable_models }, null, 2))}</pre>`;
+        document.getElementById("damageTableBox").innerHTML = renderTable(["id", "damage_level", "change_score", "structural_indicator", "flood_indicator"], data.damage_results || []);
+
+        // 5. Map
+        renderMap(data.map_data);
+
+        // 6 & 7. Resource planning & routes
+        document.getElementById("confirmBox").textContent = inc.notice || "Human commander confirmation required.";
+        document.getElementById("inventoryTbl").innerHTML = renderTable(["name", "category", "initial_units", "recommended_units", "remaining_units"], inc.resource_inventory || []);
+        document.getElementById("dispatchTbl").innerHTML = renderTable(["zone_id", "priority_tier", "resource_name", "units_assigned", "transport_mode", "eta_min"], data.assignments || []);
 
         const spatialRows = (data.spatial_summary?.zones || []).map(z => ({
           zone_id: z.zone_id,
@@ -222,22 +656,34 @@
           best_route_m: z.best_road_route?.distance_m ?? z.best_boat_route?.distance_m ?? z.nearest_air_route?.distance_m ?? "-"
         }));
         document.getElementById("spatialTbl").innerHTML = renderTable(["zone_id", "access_mode", "road_accessible", "boat_accessible", "best_route_m"], spatialRows);
-        document.getElementById("dispatchTbl").innerHTML = renderTable(["zone_id", "priority_tier", "resource_name", "units_assigned", "transport_mode", "eta_min"], data.assignments || []);
 
+        // 8. UAV Telemetry & Georef
+        document.getElementById("telemetryBox").innerHTML = `<pre>${escapeHtml(JSON.stringify(data.uav_telemetry_sample || {}, null, 2))}</pre>`;
+        document.getElementById("georefTbl").innerHTML = renderTable(["frame_id", "class", "confidence", "lat", "lon"], (data.uav_detections || []).slice(0, 60));
+
+        // 9. Reports preview
+        document.getElementById("reportPreview").textContent = data.incident_summary_text || "";
+
+        // 10. Agent Logs
         const agentsHtml = Object.entries(data.agents || {}).map(([name, out]) =>
-          `<details><summary>${name} — ${out.reason || ""}</summary><pre>${JSON.stringify(out, null, 2)}</pre></details>`
+          `<details><summary>${escapeHtml(name)} — ${escapeHtml(out.reason || "")}</summary><pre>${escapeHtml(JSON.stringify(out, null, 2))}</pre></details>`
         ).join("");
-        document.getElementById("agentLogs").innerHTML = agentsHtml + `<details><summary>TokenBudget Usage</summary><pre>${JSON.stringify(data.token_usage, null, 2)}</pre></details>`;
+        document.getElementById("agentLogs").innerHTML = agentsHtml + `<details><summary>TokenBudget Usage</summary><pre>${escapeHtml(JSON.stringify(data.token_usage, null, 2))}</pre></details>`;
       } catch (e) {
-        errEl.textContent = e.message;
+        errEl.textContent = e.message || "Assessment failed";
         errEl.style.display = "block";
       } finally {
+        loadingEl.style.display = "none";
         btn.disabled = false; btn.textContent = "Run Assessment Pipeline";
       }
     }
 
     document.getElementById("runBtn").addEventListener("click", runAssess);
-    window.addEventListener("DOMContentLoaded", runAssess);
+    document.getElementById("runUploadBtn").addEventListener("click", runAssess);
+    window.addEventListener("DOMContentLoaded", () => {
+      loadHealthStatus();
+      runAssess();
+    });
   </script>
 </body>
 </html>

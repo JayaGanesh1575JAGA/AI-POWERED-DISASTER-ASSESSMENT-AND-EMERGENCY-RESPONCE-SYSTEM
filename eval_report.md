@@ -1,6 +1,6 @@
 # Evaluation Report (Measured Values Only)
 
-- **Generated (UTC):** 2026-12-01T05:05:26.975403+00:00
+- **Generated (UTC):** 2026-12-01T15:29:19.912700+00:00
 - **Dataset Mode:** Synthetic samples (xBD/VisDrone/RescueNet schemas)
 
 ## 1. Georeferencing Accuracy (Synthetic Ground-Truth Set)
@@ -24,16 +24,16 @@
 - Accuracy: `0.75` (6/8)
 
 ## 4. Pipeline Throughput, Latency & Token Budget
-- Detection FPS (baseline): `145.21`
-- Latency per frame (baseline): `6.89 ms`
-- Full pipeline runtime: `0.234 s`
+- Detection FPS (baseline): `172.94`
+- Latency per frame (baseline): `5.78 ms`
+- Full pipeline runtime: `0.194 s`
 - Billable LLM tokens per run: `0` (cap `3500`, calls `5`)
 
 ## 5. Edge Optimization Benchmark (CPU ONNX Runtime; not tested on Jetson)
 - Providers: `CPUExecutionProvider`
-- Baseline (stride=1, 640x480, batch=1): `172.18 FPS`, `5.81 ms/frame`
-- Edge-optimized (stride=2, 320x240, batch=4): `1121.49 FPS`, `1.67 ms/frame`
-- Effective speedup: `6.51x`
+- Baseline (stride=1, 640x480, batch=1): `213.7 FPS`, `4.68 ms/frame`
+- Edge-optimized (stride=2, 320x240, batch=4): `1269.12 FPS`, `1.48 ms/frame`
+- Effective speedup: `5.94x`
 
 ## 6. Storage Schema Validation
 - `store/detections.geojson`: valid=`True`, features=`106`
