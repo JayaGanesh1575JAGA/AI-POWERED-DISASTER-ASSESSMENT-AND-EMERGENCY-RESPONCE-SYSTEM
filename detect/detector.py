@@ -10,7 +10,8 @@ import numpy as np
 import onnxruntime as ort
 
 from config import Settings, get_settings
-from detect.onnx_model import CLASSES, build_disaster_detector_onnx
+
+CLASSES = ["background", "person", "vehicle", "building"]
 
 
 def _iou(a: Sequence[float], b: Sequence[float]) -> float:
@@ -63,6 +64,8 @@ class ONNXObjectDetector:
         else:
             self.model_path = default_cnn
             if not self.model_path.exists():
+                from detect.onnx_model import build_disaster_detector_onnx
+
                 build_disaster_detector_onnx(self.model_path)
 
         available = ort.get_available_providers()

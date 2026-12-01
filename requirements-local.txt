@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8.0.0
+onnx>=1.16.0
+streamlit>=1.36.0
+streamlit-folium>=0.22.0
+google-adk>=1.0.0
+earthengine-api>=1.0.0

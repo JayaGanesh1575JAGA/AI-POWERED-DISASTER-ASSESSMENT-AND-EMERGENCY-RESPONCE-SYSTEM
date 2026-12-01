@@ -43,7 +43,18 @@ class Settings:
 
 
 def get_settings() -> Settings:
-    s = Settings()
+    if os.getenv("VERCEL") or not os.access(ROOT_DIR, os.W_OK):
+        tmp_base = Path("/tmp/promtathon")
+        s = Settings(
+            cache_dir=tmp_base / "cache",
+            store_dir=tmp_base / "store",
+            outputs_dir=tmp_base / "outputs",
+        )
+    else:
+        s = Settings()
     for d in (s.data_dir, s.sample_dir, s.cache_dir, s.store_dir, s.outputs_dir, s.models_dir):
-        d.mkdir(parents=True, exist_ok=True)
+        try:
+            d.mkdir(parents=True, exist_ok=True)
+        except OSError:
+            pass
     return s

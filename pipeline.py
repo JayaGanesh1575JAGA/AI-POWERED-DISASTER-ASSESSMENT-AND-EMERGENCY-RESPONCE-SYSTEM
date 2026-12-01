@@ -2,7 +2,9 @@
 from __future__ import annotations
 
 import json
+import os
 import time
+from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -99,14 +101,21 @@ def run_pipeline(
         navic_feed_path=s.navic_feed_path or None,
     )
 
-    # Ensure sample AOI matches resolved location if running on offline sample data
+    # Ensure sample AOI matches resolved location; use /tmp if sample_dir is read-only (e.g. Vercel)
     meta_path = s.sample_dir / "sat_metadata.json"
+    needs_regen = True
     if meta_path.exists():
         cur_meta = json.loads(meta_path.read_text())
-        if abs(cur_meta.get("center_lat", 0.0) - pos.lat) > 1e-3 or abs(cur_meta.get("center_lon", 0.0) - pos.lon) > 1e-3:
-            generate_all(center_lat=pos.lat, center_lon=pos.lon, location_name=pos.location_name)
-    else:
-        generate_all(center_lat=pos.lat, center_lon=pos.lon, location_name=pos.location_name)
+        needs_regen = (
+            abs(cur_meta.get("center_lat", 0.0) - pos.lat) > 1e-3
+            or abs(cur_meta.get("center_lon", 0.0) - pos.lon) > 1e-3
+        )
+    if needs_regen:
+        if not os.access(s.sample_dir, os.W_OK):
+            tmp_samples = Path("/tmp/disaster_samples")
+            tmp_samples.mkdir(parents=True, exist_ok=True)
+            s = replace(s, sample_dir=tmp_samples)
+        generate_all(center_lat=pos.lat, center_lon=pos.lon, location_name=pos.location_name, out_dir=s.sample_dir)
 
     # 1. Ingest
     sat = load_satellite_pair(settings=s, use_gee=use_gee)

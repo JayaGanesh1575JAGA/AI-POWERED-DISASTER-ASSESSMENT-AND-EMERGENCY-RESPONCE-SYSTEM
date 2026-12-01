@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ISRO PromptWars — Chennai Disaster Assessment & Emergency Response</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --ok: #22c55e; --warn: #f59e0b; --err: #ef4444; border-color: #334155; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    header { padding: 1rem 1.5rem; border-bottom: 1px solid #334155; background: #0b1220; }
+    header h1 { margin: 0 0 .25rem 0; font-size: 1.35rem; }
+    header p { margin: 0; color: var(--muted); font-size: .88rem; }
+    .layout { display: grid; grid-template-columns: 320px 1fr; gap: 1rem; padding: 1rem 1.5rem; }
+    @media (max-width: 960px) { .layout { grid-template-columns: 1fr; } }
+    .card { background: var(--card); border: 1px solid #334155; border-radius: 10px; padding: 1rem; margin-bottom: 1rem; }
+    label { display: block; font-size: .82rem; color: var(--muted); margin-top: .65rem; }
+    input, select, button { width: 100%; margin-top: .25rem; padding: .5rem .65rem; border-radius: 6px; border: 1px solid #475569; background: #0f172a; color: var(--text); font-size: .9rem; }
+    input[type="checkbox"] { width: auto; margin-right: .45rem; }
+    .chk { display: flex; align-items: center; margin-top: .7rem; font-size: .86rem; color: var(--text); }
+    button.primary { background: #0284c7; border-color: #0ea5e9; font-weight: 600; cursor: pointer; margin-top: 1rem; }
+    button.primary:hover { background: #0369a1; }
+    button.secondary { background: #1e293b; border-color: #475569; cursor: pointer; width: auto; display: inline-block; margin-right: .5rem; }
+    .banner { padding: .7rem 1rem; border-radius: 8px; border-left: 4px solid var(--accent); background: #0c233a; margin-bottom: 1rem; font-size: .88rem; }
+    .banner.err { border-left-color: var(--err); background: #3b0d0d; }
+    .metrics { display: grid; grid-template-columns: repeat(5, 1fr); gap: .75rem; margin-bottom: 1rem; }
+    @media (max-width: 800px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+    .metric { background: var(--card); border: 1px solid #334155; border-radius: 8px; padding: .75rem; }
+    .metric .k { font-size: .78rem; color: var(--muted); }
+    .metric .v { font-size: 1.3rem; font-weight: 700; margin-top: .15rem; }
+    .grid2 { display: grid; grid-template-columns: 1.2fr 1fr; gap: 1rem; }
+    @media (max-width: 960px) { .grid2 { grid-template-columns: 1fr; } }
+    iframe.map { width: 100%; height: 460px; border: 1px solid #334155; border-radius: 8px; background: #fff; }
+    img.preview { width: 100%; border-radius: 8px; border: 1px solid #334155; }
+    table { width: 100%; border-collapse: collapse; font-size: .84rem; margin-top: .5rem; }
+    th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid #334155; }
+    th { color: var(--muted); font-weight: 600; }
+    details { border: 1px solid #334155; border-radius: 6px; padding: .5rem .75rem; margin-top: .5rem; background: #0f172a; }
+    summary { cursor: pointer; font-weight: 600; font-size: .88rem; }
+    pre { overflow-x: auto; font-size: .78rem; color: #cbd5e1; margin: .5rem 0 0 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chennai Disaster Assessment &amp; Emergency Response</h1>
+    <p>Configured demonstration AOI: Chennai, Tamil Nadu, India (13.0827, 80.2707) | NavIC-ready positioning with offline fallback (no GPS, GPRS positioning, or browser geolocation).</p>
+  </header>
+
+  <main class="layout">
+    <aside class="card" aria-label="Assessment Controls">
+      <h2 style="margin-top:0;font-size:1rem;">Chennai AOI Controls</h2>
+      <label for="sector">Chennai Sector</label>
+      <select id="sector">
+        <option value="13.0827,80.2707|Chennai Central">Chennai Central (Default — 13.0827, 80.2707)</option>
+        <option value="13.0012,80.2565|Adyar / Velachery Sector">Adyar / Velachery Sector (13.0012, 80.2565)</option>
+        <option value="13.2100,80.3200|Ennore / North Chennai">Ennore / North Chennai (13.2100, 80.3200)</option>
+        <option value="12.9249,80.1000|Tambaram / South Chennai">Tambaram / South Chennai (12.9249, 80.1000)</option>
+        <option value="custom">Custom Chennai Coordinates</option>
+      </select>
+
+      <div id="customCoords" style="display:none;">
+        <label for="lat">Latitude (12.80 .. 13.28 N)</label>
+        <input id="lat" type="number" step="0.0001" value="13.0827" />
+        <label for="lon">Longitude (80.05 .. 80.36 E)</label>
+        <input id="lon" type="number" step="0.0001" value="80.2707" />
+        <label for="locName">Sector Label</label>
+        <input id="locName" type="text" value="Custom Chennai Sector" />
+      </div>
+
+      <label for="uavFile">Upload UAV Image (optional, &lt;4 MB)</label>
+      <input id="uavFile" type="file" accept=".jpg,.jpeg,.png,.mp4" />
+
+      <label for="modelChoice">Object Detection Model</label>
+      <select id="modelChoice">
+        <option value="synthetic_cnn">Synthetic Demo CNN (disaster_detector.onnx)</option>
+        <option value="visdrone_yolov8n">Real Fine-Tuned VisDrone YOLOv8n (visdrone_yolov8n.onnx)</option>
+      </select>
+
+      <label class="chk"><input id="useEdge" type="checkbox" /> Edge Optimization (stride=2, batch=4)</label>
+      <label class="chk"><input id="useGee" type="checkbox" /> Try Google Earth Engine (offline fallback)</label>
+
+      <button id="runBtn" class="primary" type="button">Run Assessment Pipeline</button>
+      <div id="errorBox" class="banner err" style="display:none;margin-top:.8rem;"></div>
+    </aside>
+
+    <section>
+      <div id="posBanner" class="banner">Initializing Chennai disaster assessment pipeline...</div>
+      <p id="originLine" style="color:var(--muted);font-size:.82rem;margin:-.4rem 0 .8rem 0;"></p>
+
+      <div class="metrics">
+        <div class="metric"><div class="k">UAV Detections</div><div class="v" id="mDets">-</div></div>
+        <div class="metric"><div class="k">Damage Assessed</div><div class="v" id="mDmg">-</div></div>
+        <div class="metric"><div class="k">Detection FPS</div><div class="v" id="mFps">-</div></div>
+        <div class="metric"><div class="k">Latency / Frame</div><div class="v" id="mLat">-</div></div>
+        <div class="metric"><div class="k">LLM Tokens Used</div><div class="v" id="mTok">-</div></div>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h2 style="margin-top:0;font-size:1rem;">Chennai Geospatial Situation &amp; Dispatch Map</h2>
+          <iframe id="mapFrame" class="map" title="Chennai Disaster Assessment Map"></iframe>
+        </div>
+        <div class="card">
+          <h2 style="margin-top:0;font-size:1rem;">Annotated UAV Frame Preview</h2>
+          <img id="uavPreview" class="preview" alt="Annotated UAV detections preview" />
+          <div style="margin-top:.75rem;">
+            <button id="dlGeojson" class="secondary" type="button">Download detections.geojson</button>
+            <button id="dlCsv" class="secondary" type="button">Download detections.csv</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h2 style="margin-top:0;font-size:1rem;">Spatial Routing &amp; Zone Accessibility</h2>
+          <div id="spatialTbl"></div>
+        </div>
+        <div class="card">
+          <h2 style="margin-top:0;font-size:1rem;">Emergency Deployment Recommendations</h2>
+          <div id="dispatchTbl"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top:0;font-size:1rem;">Explainable Agent Execution Logs &amp; TokenBudget</h2>
+        <div id="agentLogs"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let latestData = null;
+    const sectorEl = document.getElementById("sector");
+    const customEl = document.getElementById("customCoords");
+    const uavFileEl = document.getElementById("uavFile");
+    const modelEl = document.getElementById("modelChoice");
+    const errEl = document.getElementById("errorBox");
+
+    sectorEl.addEventListener("change", () => {
+      customEl.style.display = sectorEl.value === "custom" ? "block" : "none";
+    });
+    uavFileEl.addEventListener("change", () => {
+      if (uavFileEl.files.length > 0) modelEl.value = "visdrone_yolov8n";
+    });
+
+    function renderTable(cols, rows) {
+      if (!rows || !rows.length) return "<p style='color:var(--muted)'>No records.</p>";
+      const head = cols.map(c => `<th>${c}</th>`).join("");
+      const body = rows.map(r => `<tr>${cols.map(c => `<td>${r[c] ?? "-"}</td>`).join("")}</tr>`).join("");
+      return `<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
+    }
+
+    function downloadText(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    document.getElementById("dlGeojson").onclick = () => latestData && downloadText("detections.geojson", latestData.geojson, "application/geo+json");
+    document.getElementById("dlCsv").onclick = () => latestData && downloadText("detections.csv", latestData.csv, "text/csv");
+
+    async function runAssess() {
+      errEl.style.display = "none";
+      const btn = document.getElementById("runBtn");
+      btn.disabled = true; btn.textContent = "Running assessment...";
+
+      try {
+        const fd = new FormData();
+        let lat = 13.0827, lon = 80.2707, locName = "Chennai Central";
+        if (sectorEl.value === "custom") {
+          lat = parseFloat(document.getElementById("lat").value);
+          lon = parseFloat(document.getElementById("lon").value);
+          locName = document.getElementById("locName").value || "Custom Chennai Sector";
+        } else {
+          const [coords, name] = sectorEl.value.split("|");
+          [lat, lon] = coords.split(",").map(Number);
+          locName = name;
+        }
+        fd.append("target_lat", String(lat));
+        fd.append("target_lon", String(lon));
+        fd.append("location_name", locName);
+        fd.append("model_choice", modelEl.value);
+        fd.append("use_edge", document.getElementById("useEdge").checked ? "true" : "false");
+        fd.append("use_gee", document.getElementById("useGee").checked ? "true" : "false");
+
+        if (uavFileEl.files.length > 0) {
+          const file = uavFileEl.files[0];
+          if (file.size > 4 * 1024 * 1024) {
+            throw new Error("Uploaded file exceeds 4 MB Vercel serverless limit. Use a smaller image or run locally with Streamlit.");
+          }
+          fd.append("file", file);
+        }
+
+        const resp = await fetch("/api/assess", { method: "POST", body: fd });
+        const data = await resp.json();
+        if (!resp.ok) throw new Error(data.detail || "Assessment failed");
+        latestData = data;
+
+        const p = data.positioning || {};
+        document.getElementById("posBanner").textContent = `Positioning: ${p.label || "Offline"} | AOI: ${p.location_name} (${p.lat}, ${p.lon})`;
+        document.getElementById("originLine").textContent = `Data Origin: ${data.data_origin} | Detector: ${data.model_used}`;
+
+        const m = data.metrics;
+        document.getElementById("mDets").textContent = m.uav_detections;
+        document.getElementById("mDmg").textContent = m.damage_assessments;
+        document.getElementById("mFps").textContent = m.detection_fps;
+        document.getElementById("mLat").textContent = `${m.detection_latency_ms} ms`;
+        document.getElementById("mTok").textContent = m.tokens_used;
+
+        document.getElementById("mapFrame").srcdoc = data.map_html || "";
+        if (data.annotated_preview_b64) {
+          document.getElementById("uavPreview").src = `data:image/png;base64,${data.annotated_preview_b64}`;
+        }
+
+        const spatialRows = (data.spatial_summary?.zones || []).map(z => ({
+          zone_id: z.zone_id,
+          access_mode: z.access_mode,
+          road_accessible: z.road_accessible,
+          boat_accessible: z.boat_accessible,
+          best_route_m: z.best_road_route?.distance_m ?? z.best_boat_route?.distance_m ?? z.nearest_air_route?.distance_m ?? "-"
+        }));
+        document.getElementById("spatialTbl").innerHTML = renderTable(["zone_id", "access_mode", "road_accessible", "boat_accessible", "best_route_m"], spatialRows);
+        document.getElementById("dispatchTbl").innerHTML = renderTable(["zone_id", "priority_tier", "resource_name", "units_assigned", "transport_mode", "eta_min"], data.assignments || []);
+
+        const agentsHtml = Object.entries(data.agents || {}).map(([name, out]) =>
+          `<details><summary>${name} — ${out.reason || ""}</summary><pre>${JSON.stringify(out, null, 2)}</pre></details>`
+        ).join("");
+        document.getElementById("agentLogs").innerHTML = agentsHtml + `<details><summary>TokenBudget Usage</summary><pre>${JSON.stringify(data.token_usage, null, 2)}</pre></details>`;
+      } catch (e) {
+        errEl.textContent = e.message;
+        errEl.style.display = "block";
+      } finally {
+        btn.disabled = false; btn.textContent = "Run Assessment Pipeline";
+      }
+    }
+
+    document.getElementById("runBtn").addEventListener("click", runAssess);
+    window.addEventListener("DOMContentLoaded", runAssess);
+  </script>
+</body>
+</html>

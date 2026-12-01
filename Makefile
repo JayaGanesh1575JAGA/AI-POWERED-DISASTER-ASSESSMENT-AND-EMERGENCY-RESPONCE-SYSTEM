@@ -4,7 +4,7 @@ PYTEST ?= .venv/bin/pytest
 .PHONY: setup data test eval app clean
 
 setup:
-	$(PYTHON) -m pip install -r requirements.txt
+	$(PYTHON) -m pip install -r requirements-local.txt
 
 data:
 	$(PYTHON) -m ingest.sample_data
@@ -17,7 +17,10 @@ eval: data
 	$(PYTHON) -m eval.run_eval
 
 app:
-	.venv/bin/streamlit run app.py
+	.venv/bin/streamlit run streamlit_app.py
+
+web:
+	.venv/bin/uvicorn app:app --host 127.0.0.1 --port 8000
 
 clean:
 	rm -rf __pycache__ */__pycache__ .pytest_cache data/cache outputs

@@ -7,7 +7,7 @@ from __future__ import annotations
 import json
 import math
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
 import cv2
 import numpy as np
@@ -392,12 +392,14 @@ def generate_all(
     center_lat: float = AOI_LAT,
     center_lon: float = AOI_LON,
     location_name: str = AOI_NAME,
+    out_dir: Optional[Path] = None,
 ) -> Dict[str, Any]:
     s = get_settings()
-    s.sample_dir.mkdir(parents=True, exist_ok=True)
-    sat = generate_satellite_samples(s.sample_dir, center_lat=center_lat, center_lon=center_lon)
-    uav = generate_uav_and_georef_samples(s.sample_dir, center_lat=center_lat, center_lon=center_lon)
-    geo = generate_geo_context(s.sample_dir, center_lat=center_lat, center_lon=center_lon)
+    target_dir = out_dir or s.sample_dir
+    target_dir.mkdir(parents=True, exist_ok=True)
+    sat = generate_satellite_samples(target_dir, center_lat=center_lat, center_lon=center_lon)
+    uav = generate_uav_and_georef_samples(target_dir, center_lat=center_lat, center_lon=center_lon)
+    geo = generate_geo_context(target_dir, center_lat=center_lat, center_lon=center_lon)
     return {
         "location": location_name,
         "center": [center_lat, center_lon],
